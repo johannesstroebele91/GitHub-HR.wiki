@@ -1,6 +1,6 @@
 This section is for successfully carrying out the project. First, the outcome of the research is stated in the part "Project Execution Process of this Project". Afterwards, the most important methodologies are explained.
 
-# This Project's Execution Process
+# This Project's Management Process
 1. research: empathise, identify requirements, ideate, plan
 2. concept: user flow, story board, core vs additional features
 3. design: styles, layout, typography, colors, fonts 
@@ -14,7 +14,7 @@ This section is for successfully carrying out the project. First, the outcome of
 * always ask the users if the newly built feature really solve their problem
 
 
-# Other Project Execution Processes
+# Other Project Management Processes
 **1) Type: General Design Thinking Process**
 1. empathise: find out more about their problems through observing, engaging and empathizing
 2. define the Problem: analyse your research and synthesise them to define the core problems
