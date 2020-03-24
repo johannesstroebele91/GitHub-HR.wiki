@@ -30,7 +30,6 @@ Ressource: [5 Stages in the Design Thinking Process](https://www.interaction-des
 1. explore: topic selection, notice
 2. create: ideate, prototype, 
 3. learn: test, share, rollout
-***
 Ressource: [Standford Design Thinking Playbook](https://static1.squarespace.com/static/57c6b79629687fde090a0fdd/t/58d3fa1e20099e1b0371a403/1490287182304/DESIGN+THINKING+PLAYBOOK.pdf)
 
 **3) Type: IBM Design Thinking Process**
