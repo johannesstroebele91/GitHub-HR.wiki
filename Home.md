@@ -1,6 +1,6 @@
-** Table of Contents**
+**Table of Contents**
 
-This wiki is a collection of the research for this project. 
+_This wiki is a collection of the research for this project. The goal of the project, a short explanation for each topic and the relation between the topics will be explained later here._
 
 1. [Project Topic](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Project-topic)
 2. [Design](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Design)
