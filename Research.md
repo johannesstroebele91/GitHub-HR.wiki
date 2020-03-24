@@ -1,23 +1,9 @@
 # Overview
-1. Organization
-2. Online Research
-3. Challenges Interviews
+1. Online Research
+2. Interviews
 
-# 1. Organization
+# 1. Online Research
 ## 1.1. Project Management
-### General
-* work time for project: approximately 140 days (24.03.2020 until 11.08.2020)
-* always build the smallest solution first (MVP) and iteratively improve it afterwards
-* if building a feature is too difficult or takes too long, either think about a easier solution or move it to the backlog and try to solve it later
-* always ask the users if the newly built feature really solve their problem
-
-### Project Execution Processes
-**My Process (based on others ones as follows)**
-1. research: empathise, identify requirements, ideate, concept (e.g. user flow, story board, core vs additional features), plan
-2. create: design, build, rollout
-3. learn: test, verify, adapt
-***
-
 **1) Type: General Design Thinking Process**
 1. empathise: find out more about their problems through observing, engaging and empathizing
 2. define the Problem: analyse your research and synthesise them to define the core problems
@@ -75,11 +61,7 @@ Ressource: [Top 4 software development methodologies](https://www.synopsys.com/b
 
 Ressource: [Scrum - Atlassian Agile Coach](https://www.atlassian.com/agile/scrum)
 
-# 2. Online Research
-
-
-# 3. Challenges Interviews
-
+# 2. Challenges
 ## 1. Interview (pretest)
 ## Participant
 Student
