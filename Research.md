@@ -11,38 +11,36 @@
 * if building a feature is too difficult or takes too long, either think about a easier solution or move it to the backlog and try to solve it later
 * always ask the users if the newly built feature really solve their problem
 
-### Project Execution methodologies
-**My Methodology based on others as follows**
-1. Problem + Solution
-2. Concept
-User flow, story board, core vs additional features -> prio by thinking about user story 
-3. Build
-Build in the respective priorisation
+### Project Execution Processes
+**My Process (based on others ones as follows)**
+1. research: empathise, identify requirements, ideate, concept (e.g. user flow, story board, core vs additional features), plan
+2. create: design, build, rollout
+3. learn: test, verify, adapt
 
-**My Methodology based on others as follows**
 **1) Type: General Design Thinking Process**
-1. Empathise: find out more about their problems through observing, engaging and empathizing
-2. Define the Problem: analyse your research and synthesise them to define the core problems
-3. Ideate: generate ideas based on your research to solve the problems
-4. Prototype: build a scaled down version of the solution
-5. Test: test the solution using with users
+1. empathise: find out more about their problems through observing, engaging and empathizing
+2. define the Problem: analyse your research and synthesise them to define the core problems
+3. ideate: generate ideas based on your research to solve the problems
+4. prototype: build a scaled down version of the solution
+5. test: test the solution using with users
 ***
 Ressource: [5 Stages in the Design Thinking Process](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process)
 
 **2) Type: Standford d.tech Design Thinking Process**
-1. Explore: topic selection, notice
-2. Create: ideate, prototype, 
-3. Learn : test, share, rollout
+1. explore: topic selection, notice
+2. create: ideate, prototype, 
+3. learn: test, share, rollout
 ***
 Ressource: [Standford Design Thinking Playbook](https://static1.squarespace.com/static/57c6b79629687fde090a0fdd/t/58d3fa1e20099e1b0371a403/1490287182304/DESIGN+THINKING+PLAYBOOK.pdf)
 
 **3) Type: IBM Design Thinking Process**
-1. Observe
-2. Make
-3. Reflect
-* Hills: align the team on the most important user outcomes to achieve
-* Playbacks: keep everybody in the loop on the work
-* Sponsor users: close the gap between assumptions and your user's real needs
+1. observe
+2. make
+3. reflect
+Important to consider:
+* hills: align the team on the most important user outcomes to achieve
+* playbacks: keep everybody in the loop on the work
+* sponsor users: close the gap between assumptions and your user's real needs
 ***
 Ressource: [IBM Design Thinking Field Guide](https://hpi.de/fileadmin/user_upload/fachgebiete/d-school/documents/01_GDTW-Files/IBM_Design_Thinking_Field_Guide_v34-new.pdf)
 
@@ -52,7 +50,6 @@ Ressource: [IBM Design Thinking Field Guide](https://hpi.de/fileadmin/user_uploa
 3. implementation
 4. verification
 5. maintenance
-
 ***
 Ressource: [Top 4 software development methodologies](https://www.synopsys.com/blogs/software-security/top-4-software-development-methodologies/)
 
@@ -69,18 +66,10 @@ Ressource: [Top 4 software development methodologies](https://www.synopsys.com/b
 Ressource: [Top 4 software development methodologies](https://www.synopsys.com/blogs/software-security/top-4-software-development-methodologies/)
 
 **6) Type: SCRUM Process**
-1. Organize the backlog: drive the product towards its product vision (e.g. market, customer)
-2. Sprint planning: work to be performed (scope) during the current sprint is planned
-3. Sprint: period when the scrum team works together to finish an increment (e.g. 2 weeks)
-4. Daily Scrum: the goal is for everyone to be on the same page, aligned with the sprint goal, and to get a plan out for the next 24 hours
-***
-Ressource: [Scrum - Atlassian Agile Coach](https://www.atlassian.com/agile/scrum)
-
-**7) Type: SCRUM Process**
-1. Organize the backlog: drive the product towards its product vision (e.g. market, customer)
-2. Sprint planning: work to be performed (scope) during the current sprint is planned
-3. Sprint: period when the scrum team works together to finish an increment (e.g. 2 weeks)
-4. Daily Scrum: the goal is for everyone to be on the same page, aligned with the sprint goal, and to get a plan out for the next 24 hours
+1. organize the backlog: drive the product towards its product vision (e.g. market, customer)
+2. sprint planning: work to be performed (scope) during the current sprint is planned
+3. sprint: period when the scrum team works together to finish an increment (e.g. 2 weeks)
+4. daily Scrum: the goal is for everyone to be on the same page, aligned with the sprint goal, and to get a plan out for the next 24 hours
 ***
 Ressource: [Scrum - Atlassian Agile Coach](https://www.atlassian.com/agile/scrum)
 
