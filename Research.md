@@ -63,11 +63,11 @@ Ressource: [Scrum - Atlassian Agile Coach](https://www.atlassian.com/agile/scrum
 
 # 2. Challenges
 ## 1. Interview (pretest)
-## Participant
-Student
-Information design
-7. Semester
-## Needs
+### Participant
+* Student
+* Information design
+* 7. Semester
+### Needs
 - wants coding languages of not only one GitHub repository, but all of them
 - wants the number of lines written in the respective coding languages
 - wants skills not only for coding but more general like on [LinkdIn](https://www.linkedin.com/)
