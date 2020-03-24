@@ -24,22 +24,26 @@
 3. ideate: generate ideas based on your research to solve the problems
 4. prototype: build a scaled down version of the solution
 5. test: test the solution using with users
+
 Ressource: [5 Stages in the Design Thinking Process](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process)
 
 **2) Type: Standford d.tech Design Thinking Process**
 1. explore: topic selection, notice
 2. create: ideate, prototype, 
 3. learn: test, share, rollout
+
 Ressource: [Standford Design Thinking Playbook](https://static1.squarespace.com/static/57c6b79629687fde090a0fdd/t/58d3fa1e20099e1b0371a403/1490287182304/DESIGN+THINKING+PLAYBOOK.pdf)
 
 **3) Type: IBM Design Thinking Process**
 1. observe
 2. make
 3. reflect
+
 Important to consider:
 * hills: align the team on the most important user outcomes to achieve
 * playbacks: keep everybody in the loop on the work
 * sponsor users: close the gap between assumptions and your user's real needs
+
 Ressource: [IBM Design Thinking Field Guide](https://hpi.de/fileadmin/user_upload/fachgebiete/d-school/documents/01_GDTW-Files/IBM_Design_Thinking_Field_Guide_v34-new.pdf)
 
 **4) Type: Waterfall Development Process**
@@ -48,6 +52,7 @@ Ressource: [IBM Design Thinking Field Guide](https://hpi.de/fileadmin/user_uploa
 3. implementation
 4. verification
 5. maintenance
+
 Ressource: [Top 4 software development methodologies](https://www.synopsys.com/blogs/software-security/top-4-software-development-methodologies/)
 
 **5) Type: DevOps**
@@ -59,6 +64,7 @@ Ressource: [Top 4 software development methodologies](https://www.synopsys.com/b
 6. deploy
 7. operate
 8. monitor
+
 Ressource: [Top 4 software development methodologies](https://www.synopsys.com/blogs/software-security/top-4-software-development-methodologies/)
 
 **6) Type: SCRUM Process**
@@ -66,6 +72,7 @@ Ressource: [Top 4 software development methodologies](https://www.synopsys.com/b
 2. sprint planning: work to be performed (scope) during the current sprint is planned
 3. sprint: period when the scrum team works together to finish an increment (e.g. 2 weeks)
 4. daily Scrum: the goal is for everyone to be on the same page, aligned with the sprint goal, and to get a plan out for the next 24 hours
+
 Ressource: [Scrum - Atlassian Agile Coach](https://www.atlassian.com/agile/scrum)
 
 # 2. Online Research
