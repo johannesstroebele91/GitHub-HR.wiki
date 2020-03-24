@@ -1,4 +1,3 @@
-# Interviews
 The goal of these interviews is to find out who the early adopters of the solution are going to be, what problems can be solved and how they solve these problems today. 
 
 **Table of Contents**
@@ -6,15 +5,15 @@ The goal of these interviews is to find out who the early adopters of the soluti
 2. Interview Pretest
 3. Interviews
 
-## 1. Interview guideline
+# 1. Interview guideline
 _Will be added later (e.g. avoid pitching or selling the solution, open questions, ...)_
 
-## 2. Interview Pretest
-### Participant
+# 2. Interview Pretest
+## Participant
 * Student
 * Information design
 * 7\. Semester
-### Needs
+## Needs
 - wants coding languages of not only one GitHub repository, but all of them
 - wants the number of lines written in the respective coding languages
 - wants skills not only for coding but more general like on [LinkdIn](https://www.linkedin.com/)
@@ -29,5 +28,5 @@ _Will be added later (e.g. avoid pitching or selling the solution, open question
    - Pluralsight: Novice, Proficent, Expert
    - Find out if user knows code
 
-## 3. Interviews
+# 3. Interviews
 _Will be added later (e.g. 5 interviews planned)_
