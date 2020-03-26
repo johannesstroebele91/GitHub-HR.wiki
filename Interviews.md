@@ -6,7 +6,33 @@ The goal of these interviews is to find out who the early adopters of the soluti
 3. Interviews
 
 # 1. Interview guideline
-_Will be added later (e.g. avoid pitching or selling the solution, open questions, ...)_
+## Introduction
+Dear interviewee,
+
+thank you for taking the time for this survey. The goal is to support human resources during the screening process of software development job applicants. Right now, job applicants often send their GitHub portfolio as supporting material. The GitHub user dashboard provides a first idea of the qualification of each applicants.
+
+The purpose of this survey is to find out if there is room for improvement and what exactly could be made better (e.g. more or less information, different data visualization types). It is part of the project 119400A (Prof. Dr. Joachim Charzinski) at the Stuttgart Media University.
+
+In completing this form, you agree that your data can be used anonymously.
+
+Thank you very much!
+
+Best regards,
+Johannes Ströbele
+## Introductory Questions
+* Do you use the GitHub on a daily basis? (strongly disagree, strongly agree)
+* Is the GitHub user dashboard familiar to you? (strongly disagree, strongly agree)
+* Do you use the dashboard for screening job applicants? (never, daily)
+* What do you expect of a good dashboard for screening? (free text)
+
+## Main Questions
+Please visit any GitHub user dashboard (e.g. https://github.com/johannesstroebele91/) and familiarise yourself with the content.
+* What did you like? (free text)
+* What don't you like and what would wish to improve? (free text)
+
+## Concluding Questions
+* Would you recommend using an "improved version" of the GitHub user dashboard as a supporting method for screening job applicants? (no, yes)
+* What do you think of the GitHub dashboard in comparison to other ones? (free text)
 
 # 2. Interview Pretest
 ## Participant
