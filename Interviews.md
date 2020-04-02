@@ -158,7 +158,7 @@ explain difficult words in the new dashboard (what is a repo or project) -> tool
 ***
 Not that great, LinkedIn and Facebook profile a lot better and easier to understand. Still good insights into technical qualifications of a job applicant
 ***
--
+_Nothing to share_
 ***
 Xing and LinkedIn have a better structure and are easier to understand
 ***
