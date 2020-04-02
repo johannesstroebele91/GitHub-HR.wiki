@@ -42,12 +42,15 @@ Johannes Ströbele
 ## Introductory Questions
 **Which current job position do you have?**
 * CEO of a IoT company
+* Software development intern
 * CEO of a financial management software company
+* Intern in human resources
 * Senior Manager in a lighting solutions company
-* 2x Software development intern
-* 2x Intern in human resources
+* Software development intern
+* Intern in human resources
 
 **What do you expect of a good profile for screening?**
+***
 Name, user id, picture, score of the qualifications, certificates, material card design for each single repo, job and university experience (where is the job applicant), link to LinkedIn
 ***
 * Which technologies does the applicant know (with diagrams like pie chart)?
@@ -67,8 +70,130 @@ Presentation of the skills of the applicant like on LinkedIn.
 *** 
 Job experience, last degree, additional qualifications if important for the job, focus areas should be shown (e.g. java)
 
-## Main Questions
+**Do you use GitHub on a daily basis?**
+* 5 point scale: from strongly disagree to strongly agree
+* Average: 3.00
+* Results: 2, 2, 2, 5, 2, 4, 4
 
+**Is the GitHub user profile familiar to you?**
+* 5 point scale: from strongly disagree to strongly agree
+* Average: 3.00
+* Results: 2, 3, 3, 3, 2, 5, 3
+
+**Do you use the profile for screening job applicants on a daily basis?**
+* 5 point scale: from strongly disagree to strongly agree
+* Average: 2.86
+* Results: 2, 2, 3, 3, 3, 3, 4
+
+## Main Questions
+_Please visit any GitHub user profile (e.g. https://github.com/johannesstroebele91/) and familiarise yourself with the content._
+
+**Is it easy to find out if the job applicant has the necessary technical qualifications on the GitHub user profile?**
+* 5 point scale: from very difficult to very easy
+* Average: 3.14
+* Results: 3, 3, 3, 2, 4, 4, 3
+
+**What do you like about the profile? **
+***
+Good structure, nice preview of the important repositories, too many tabs for the top menu, clean aesthetical design, nice short abstract and image
+***
+Contributions in the last year is good for understanding that somebody is actively coding, activity feed is nice, structure not that great, not intuitive, facebook and LinkedIn is better, its not apparent that the profile is actually a profile
+***
+Contributions in the last year is good for understanding that somebody is actively coding, activity feed is nice, structure is not that great and not intuitive -> facebook or LinkedIn are better,  doesn't look much like a profile (facebook and LinkedIn are again a lot better)
+***
+Activity via contributions diagram, number of repos and commits, easy to understand, very trustworthy
+***
+Profile, short descriptions, pinned repositories are super helpful (but needs to be adapted for every job applications), i find it trustworthy (like xing), 
+***
+Easy to find out if the job applicant has the necessary technical qualifications on the GitHub user profile, because 
+Especially the contributions graph makes it easy to see how active somebody codes"
+***
+- Time view (Contributions in the last year)
+- Repository view, which technologies were used
+- stars are cool (social interaction)
+
+**What don't you like and what would wish to improve?**
+***
+Would like to see also previous work experience (doesn't want to go on LinkedIn for that), show which projects were created during being on the job, ability to compare multiple job candidates, overview how much of which languages the candidate coded (year would be great), activity is important -> more 2 years a go or now?
+***
+Would like to see the stars for each repository (most liked repositories), more data visualizations, CV would be great, followers and following, more social interactions like starring a project the, the user information should be like in LinkedIn, navigation not with tabs but a sidebar, wants more visualized data about the repositories in the overview (e.g. screenshots)
+***
+Overview of qualifications is not there -> a scale would be great
+repos -> how many repos? why did somebody build a project? Would like to see the stars for each repository (most liked repositories), a picture for each repo optional
+more data visualizations, CV would be great, followers and following
+most important social count, more social interactions like starring a project the, the user information should be like in LinkedIn, navigation not with tabs but a sidebar, ""pinned"" should be named to pinned repos, not really intuitive for non-techies
+***Wants to see clearly how much coding experience he or she has?  
+Full Stack Developer, Web Developer, Frontend Developer, Backend Developer"
+***
+Repositories are enough, activity of contributions are maybe an overkill, i want a contributions overview for each project! really important for the project I'm interested in,   
+***
+Show organisations in more details -> name of orga, contributions to orga, languages of commits, star graph (commits, pull requests, releases), different position of organizations!, show the first organizations as material cards with coding languages (which is shown already in the tooltip that pops up)
+Comparison of applicants: Would need to open up multiple tabs -> would be cool to compare them side by side via drag and drop;
+contribution graph or just the number of commits of the last months, picture, name, coding languages with numbers, repos
+would be great to be able to filter certain coding languages, also via time (last year)
+***
+- Percent view, which tech is used (general and for every project)
+- all tech should be shown for every repo
+- Not clear navigation
+- The most stared repos should be shown
+- Comparison is not that important
 
 ## Concluding Questions
+**Is it easy to find out if the job applicant is actively coding on the profile?**
+* 5 point scale: from no to very yes
+* Average: 4.57
+* Results: 4, 5, 5, 3, 5, 5, 5
 
+**What do you think of the GitHub profile in comparison to other ones?**
+***
+I think that Ryte (online performance of websites) has a better dashboard. Many different data visualizations for the right use case, score point system that allows for direct comparison, and much more features are better than in the current GitHub user dashboard.
+***
+Normale HR und Unternehmer nutzen es nicht
+Questionable which target group -> HR vs tech team. Wird schnell zu technisch -> Jemand der für viele Stellen sucht -> was will ich beim Techy genau anschauen
+-> was macht das Attraktiv für jmd der weniger techisch unterwegs ist
+-> Guideline mehr geben#
+didnt understand what pinned means -> pinned repo
+most important social count,
+explain difficult words in the new dashboard (what is a repo or project) -> tool tips! ->make it as easy as possible -> non-techie explanation
+***
+Not that great, LinkedIn and Facebook profile a lot better and easier to understand. Still good insights into technical qualifications of a job applicant
+***
+-
+***
+Xing and LinkedIn have a better structure and are easier to understand
+***
+LinkedIn is good, but kinda fake (can be faked). GitHub shows your real work and is therefore better. Therefore, it would be great to have something like this. Great that you could say that people are great in something, but is not so important if you already have the commits like on GitHub.
+Gitlab a little worse
+***
+GitHub is currently 3, so neutral. Need to dig down for detailed explanation.
+
+**Anything else that you would like to share?**
+***
+Ordinary HR staff does not use GitHub. Mostly the tech team uses it and HR only forwards it. Also, mostly just students send their GitHub profile. Professionals rarely have projects there or only have practical experience from their work on their previous job.
+Therefore, the target group should be tech teams that search for students or young professionals that have a higher possibility of using GitHub.
+The reason for ordinary HR staff not using GitHub is that it gets technical very fast -> needs more explanations!
+-> more help and guideline (https://www.userlane.com/?utm_source=google&utm_medium=search&utm_campaign=branding&gclid=Cj0KCQjwyPbzBRDsARIsAFh15Jb_Dzig9uN6aN21oCFFv3nFxnr7IE8jo0xgRvcZF6OXIKclZWpiSwwaAqnBEALw_wcB)
+explain difficult words in the new dashboard (what is a repo or project) -> tool tips! ->make it as easy as possible -> non-techie explanation"
+***
+More coding challenges, blogging, stack overflow, ...,
+because its difficult to find technical qualifications out via GitHub
+just an advantage is GitHub profile
+***
+Name should be shown, not the username
+HR only scanns generally -> technical team more detailed for GitHub
+-> team lead mostly decides based on e.g. GitHub, CV, motivational letter
+Time is important -> constributions in the last months
+Comparison of multiple job application profiles would be great -> short information of coding language comparison
+-> Amazon, idealo
+-> selection possible
+Separate page to compare the applicants
+More details about organizations contributions
+Software lead makes the decision -> he needs the GitHub 
+-> bigger companies need it more -> need to screen more
+-> therefore would be great
+-> but smaller companies not
+***
+Stay open, don't fixate on one solution.
+***
+What would be also great to show if he helps others (stack overflow)
+-> integration would be nice"
