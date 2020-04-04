@@ -216,7 +216,12 @@ Stay open, don't fixate on one solution.
 What would be also great to show if he helps others (stack overflow)
 -> integration would be nice
 # 3. Interview Analysis
-* Use GitHub on a daily basis: results show every month or week on average
-* The GitHub user profile familiar: results show that they are moderately familiar
-* The profile is used for screening job applicants on a daily basis: results show that it is used monthly on average
-* Finding out if the job applicant has the necessary technical qualifications: moderately easy
+## 3.1. Quantitative questions
+* GitHub is used: every few weeks on average
+* The GitHub user profile familiar: it is moderately familiar on average
+* The profile is used for screening job applicants on: a monthly basis on average
+* Finding out if the job applicant has the necessary technical qualifications is: moderately easy on average
+* Finding out if the job applicant is actively coding on the profile is: easy on average
+* Comparing two or more job applicants via the profile is: difficult on average
+* Recommending an "improved version" of the GitHub user profile as a supporting method for screening job applicants to others: nearly everybody
+## 3.2. Qualitative questions
