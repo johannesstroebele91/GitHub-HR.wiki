@@ -222,17 +222,39 @@ What would be also great to show if he helps others (stack overflow)
 * Finding out if the job applicant is actively coding on the profile is: **easy on average**
 * Comparing two or more job applicants via the profile is: **difficult on average**
 * Recommending an "improved version" of the GitHub user profile as a supporting method for screening job applicants to others: **yes on average**
+
 ## 3.2. Qualitative questions
 _Sorting each interview feedback into the objectives categories based on the number of mentions:_  
 ### Use Cases
-1. clicking through every repository of the GitHub user to find out which coding languages they know and how good they are with them
-2. viewing how much each user contributed during the last year via the contribution diagram
-3. To compare job applicants, they open a browser window for each GitHub user and put them next to each other  
-### Improvement possibilities (sorted by 
-1. Overview of coding languages across all GitHub repositories and organizations with their respective number of bytes written (not only per repository)
-2. Display of the social recognition (e.g. the amount of followers for the user and the repositories)
-3. Showing a rating for the code quality (e.g. based on a linter analysis or other methods)
-4. Practical experience, certificates , highest completed degree, and learned skills should be shown, like on LinkedIn
+1. screening the basic profile information (e.g. number of repositories, number of followers, pinned repositories, profile picture, website) (7) 
+2. clicking through every repository of the GitHub user to find out which coding languages they know and how good they are with them (4)
+3. viewing how much each user contributed during the last year via the contribution diagram (5)
+4. comparing job applicants by opening a browser window for each GitHub user and putting them next to each other (3)
+
+### Feature Improvement Possibilities
+1. Activity of the user during the last couple of months (e.g. does the user only code right before the job application or also before?) (6)
+2. Overview of coding languages across all GitHub repositories and organizations with their respective number of bytes written (not only per repository) (visualization with a pie chart) (5)
+3. Display of the social recognition (e.g. amount of collaboration, amount of of followers for the user and the repositories) (4)
+4. Comparing the user with other users (e.g. based on coding languages, score point system that allows for direct comparison, like on idealo or Amazon)(some say that comparison is not that important and they don't want to use a tool that compares users by e.g. bytes of a certain coding language) (3)
+5. Showing a rating for the code quality (e.g. based on a linter analysis or other methods) (1)
+6. Searching for coding languages across all repositories (1)  
+7. External information needed: Filter for a certain job position based on coding languages (backend, frontend, ...) (1)
+8. Showing how well the version control is used (e.g. branches, number of commits, ...) (1)
+10. Show organisations in more details (e.g. name, languages used in my commits to the organization, amount of contributions) (1)
+11. Show the most stared repos (1)
+12. The real name should be shown if possible (not only username)
+12. External information needed: Linking to other pages of the user (e.g. portfolio website, LinkedIn, blogs, stack overflow, ...) (1)
+13. External information needed: comparing if the user codes with new technology or just old ones (e.g. Angular, Go, Continuous Integration, Docker) (1)
+14. Displaying if the user implemented tests (e.g. unit tests) (1)
+15. External information needed: Timeline of practical experience from university or on the job (e.g. highest completed degree from LinkedIn, Xing, ...) (2)
+
+### Design Improvement Possibilities
+1. More visualizations for the right use case that to make data easier to understand (e.g. diagrams, screenshots) (4)
+2. Structure needs to be improved. LinkedIn is a lot easier to understand quickly and more intuitive (e.g. profile should look more like a profile) (3)
+3. Material card design for each single repository (1)
+4. Less tabs for the top menu (1)
+5. Navigation not with tabs at the tob menu but a sidebar (1) 
+6. Show the organizations as material cards with coding languages (similar as the tooltip that pops up on the current site) (1)
 ### Target Groups
 1. Respective development team the job applicant wants to work for: decide between the preselected job applicants from the human resources team and are the only ones that can verify the technical knowledge via the GitHub user data
 2. Human resources: preselect the job applicants for the development team (need to screen many applicants which is why visualzing the GitHub user data in an non-technical way is important to them)
