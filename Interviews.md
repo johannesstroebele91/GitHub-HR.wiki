@@ -21,10 +21,10 @@ In total eight interviews were conducted during 2 weeks. The results are shown b
 - wants skills not only for coding but more general like on [LinkdIn](https://www.linkedin.com/)
 - wants certificates that were achieved by coding like on [Pluralsight](https://www.pluralsight.com/)
 - wants reputation for helping other people like on [Stack Overflow](https://stackoverflow.com/) (e.g. users can vote repositories up and down -> show favourites of the community)
-- Thinks that there are three target groups mainly
-   - Human resources searches GitHub users that likely are a fit for the respective development team
-   - Development team searches GitHub users that are highly skilled in software development (e.g. coding languages) they need
- - other GitHub users that search people to code together 
+- thinks that there are three target groups mainly
+   - human resources searches GitHub users that likely are a fit for the respective development team
+   - development team searches GitHub users that are highly skilled in software development (e.g. coding languages) they need
+   - other GitHub users that search people to code together 
 - wants rating for quality of code
    - Linter -> Warnings amount in comparison to amount of code
    - Pluralsight: Novice, Proficent, Expert
@@ -231,7 +231,9 @@ _Sorting each interview feedback into the objectives categories based on the num
 ### Improvement possibilities (sorted by 
 1. Overview of coding languages across all GitHub repositories and organizations with their respective number of bytes written (not only per repository)
 2. Display of the social recognition (e.g. the amount of followers for the user and the repositories)
-3. Practical experience, certificates , highest completed degree, and learned skills should be shown, like on LinkedIn
+3. Showing a rating for the code quality (e.g. based on a linter analysis or other methods)
+4. Practical experience, certificates , highest completed degree, and learned skills should be shown, like on LinkedIn
 ### Target Groups
-* Human resources searches GitHub users that likely are a fit for the respective development team
-* Development team searches GitHub users that are highly skilled in software development (e.g. coding languages) they need
+1. Respective development team the job applicant wants to work for: decide between the preselected job applicants from the human resources team and are the only ones that can verify the technical knowledge via the GitHub user data
+2. Human resources: preselect the job applicants for the development team (need to screen many applicants which is why visualzing the GitHub user data in an non-technical way is important to them)
+3. GitHub users: search for other users to work with and try to present their technical qualifications in a positive and clear way
