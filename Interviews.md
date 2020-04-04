@@ -32,7 +32,8 @@ In total eight interviews were conducted during 2 weeks. The results are shown b
    - Pluralsight: Novice, Proficent, Expert
    - Find out if user knows code
 
-## 2.2. Introduction
+## 2.2. Ordinary Interviews
+### Introduction
 Dear interviewee,
 
 thank you for taking the time for this survey. The goal is to support human resources during the screening process of software development job applicants. Right now, job applicants often send their GitHub portfolio as supporting material. The GitHub user profile provides a first idea of the qualification of each applicant.
@@ -46,7 +47,7 @@ Thank you very much!
 Best regards,
 Johannes Ströbele
 
-## 2.3. Introductory Questions
+### Starting Questions
 **Which current job position do you have?**
 * CEO of a IoT company
 * Software development intern
@@ -92,7 +93,7 @@ Job experience, last degree, additional qualifications if important for the job,
 * Average: 2.86
 * Results: 2, 2, 3, 3, 3, 3, 4
 
-## 2.4. Main Questions
+### Main Questions
 _Please visit any GitHub user profile (e.g. https://github.com/johannesstroebele91/) and familiarise yourself with the content._
 
 **Is it easy to find out if the job applicant has the necessary technical qualifications on the GitHub user profile?**
@@ -100,7 +101,17 @@ _Please visit any GitHub user profile (e.g. https://github.com/johannesstroebele
 * Average: 3.14
 * Results: 3, 3, 3, 2, 4, 4, 3
 
-**What do you like about the profile? **
+**Is it easy to find out if the job applicant is actively coding on the profile?**
+* 5 point scale: from no to very yes
+* Average: 4.43
+* Results: 4, 4, 4, 5, 4, 5, 5
+
+**Is it easy to compare two or more job applicants via the profile?**
+* 5 point scale: from very difficult to very easy
+* Average: 2.43
+* Results: 2, 2, 2, 2, 3, 2, 4
+
+**What do you like about the profile?**
 ***
 Good structure, nice preview of the important repositories, too many tabs for the top menu, clean aesthetical design, nice short abstract and image
 ***
@@ -145,8 +156,8 @@ would be great to be able to filter certain coding languages, also via time (las
 - The most stared repos should be shown
 - Comparison is not that important
 
-## 2.5. Concluding Questions
-**Is it easy to find out if the job applicant is actively coding on the profile?**
+### Concluding Questions
+**Would you recommend using an "improved version" of the GitHub user profile as a supporting method for screening job applicants?**
 * 5 point scale: from no to very yes
 * Average: 4.57
 * Results: 4, 5, 5, 3, 5, 5, 5
@@ -205,4 +216,7 @@ Stay open, don't fixate on one solution.
 What would be also great to show if he helps others (stack overflow)
 -> integration would be nice
 # 3. Interview Analysis
-_TODO: Insert here the analysis of the interview results_
+* Use GitHub on a daily basis: results show every month or week on average
+* The GitHub user profile familiar: results show that they are moderately familiar
+* The profile is used for screening job applicants on a daily basis: results show that it is used monthly on average
+* Finding out if the job applicant has the necessary technical qualifications: moderately easy
