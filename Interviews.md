@@ -215,13 +215,13 @@ What would be also great to show if he helps others (stack overflow)
 -> integration would be nice
 # 3. Interview Analysis
 ## 3.1. Quantitative questions
-* GitHub is used: **every few weeks on average**
-* The GitHub user profile familiar it is: **moderately familiar on average**
-* The profile is used for screening job applicants on: **a monthly basis on average**
-* Finding out if the job applicant has the necessary technical qualifications is: **moderately easy on average**
-* Finding out if the job applicant is actively coding on the profile is: **easy on average**
-* Comparing two or more job applicants via the profile is: **difficult on average**
-* Recommending an "improved version" of the GitHub user profile as a supporting method for screening job applicants to others: **yes on average**
+* GitHub is used: _every few weeks on average_
+* The GitHub user profile familiar it is: _moderately familiar on average_
+* The profile is used for screening job applicants on: _a monthly basis on average_
+* Finding out if the job applicant has the necessary technical qualifications is: _moderately easy on average_
+* Finding out if the job applicant is actively coding on the profile is: _easy on average_
+* Comparing two or more job applicants via the profile is: _difficult on average_
+* Recommending an "improved version" of the GitHub user profile as a supporting method for screening job applicants to others: _yes on average_
 
 ## 3.2. Qualitative questions
 _Sorting each interview feedback into the objectives categories based on the number of mentions:_  
