@@ -1,19 +1,23 @@
 The goal of these interviews is to find out who the early adopters of the solution are going to be, what problems can be solved and how they solve these problems today. 
 
 **Table of Contents**
-1. Interview Pretest
+1. Goals
+1. Pretest
 2. Interviews
 
-# 1. Interview Pretest
-## Goal
+# 1. Goals
 * Identify areas of improvement for the GitHub user profile
 * Get deeper understanding of the different use cases for the GitHub user profile
 * Identify target groups
-## Participant
+
+# 2. Interviews
+In total eight interviews were conducted during 2 weeks. The results are shown below
+## 2.1. Unstructured Pretest
+### Participant
 * Software Development and UX Design intern
 * Information design student
 * Uses GitHub user profile frequently to apply for software development jobs
-## Results
+### Results
 - wants coding languages of not only one GitHub repository, but all of them
 - wants the number of lines written in the respective coding languages
 - wants skills not only for coding but more general like on [LinkdIn](https://www.linkedin.com/)
@@ -28,8 +32,7 @@ The goal of these interviews is to find out who the early adopters of the soluti
    - Pluralsight: Novice, Proficent, Expert
    - Find out if user knows code
 
-# 2. Interviews
-## Introduction
+## 2.2. Introduction
 Dear interviewee,
 
 thank you for taking the time for this survey. The goal is to support human resources during the screening process of software development job applicants. Right now, job applicants often send their GitHub portfolio as supporting material. The GitHub user profile provides a first idea of the qualification of each applicant.
@@ -43,7 +46,7 @@ Thank you very much!
 Best regards,
 Johannes Ströbele
 
-## Introductory Questions
+## 2.3. Introductory Questions
 **Which current job position do you have?**
 * CEO of a IoT company
 * Software development intern
@@ -89,7 +92,7 @@ Job experience, last degree, additional qualifications if important for the job,
 * Average: 2.86
 * Results: 2, 2, 3, 3, 3, 3, 4
 
-## Main Questions
+## 2.4. Main Questions
 _Please visit any GitHub user profile (e.g. https://github.com/johannesstroebele91/) and familiarise yourself with the content._
 
 **Is it easy to find out if the job applicant has the necessary technical qualifications on the GitHub user profile?**
@@ -142,7 +145,7 @@ would be great to be able to filter certain coding languages, also via time (las
 - The most stared repos should be shown
 - Comparison is not that important
 
-## Concluding Questions
+## 2.5. Concluding Questions
 **Is it easy to find out if the job applicant is actively coding on the profile?**
 * 5 point scale: from no to very yes
 * Average: 4.57
@@ -200,4 +203,6 @@ Software lead makes the decision -> he needs the GitHub
 Stay open, don't fixate on one solution.
 ***
 What would be also great to show if he helps others (stack overflow)
--> integration would be nice"
+-> integration would be nice
+# 3. Interview Analysis
+_TODO: Insert here the analysis of the interview results_
