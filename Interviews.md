@@ -5,11 +5,15 @@ The goal of these interviews is to find out who the early adopters of the soluti
 2. Interviews
 
 # 1. Interview Pretest
+## Goal
+* Identify areas of improvement for the GitHub user profile
+* Get deeper understanding of the different use cases for the GitHub user profile
+* Identify target groups
 ## Participant
-* Student
-* Information design
-* 7\. Semester
-## Needs
+* Software Development and UX Design intern
+* Information design student
+* Uses GitHub user profile frequently to apply for software development jobs
+## Results
 - wants coding languages of not only one GitHub repository, but all of them
 - wants the number of lines written in the respective coding languages
 - wants skills not only for coding but more general like on [LinkdIn](https://www.linkedin.com/)
