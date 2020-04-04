@@ -1,14 +1,12 @@
-The goal of these interviews is to find out who the early adopters of the solution are going to be, what problems can be solved and how they solve these problems today. 
-
 **Table of Contents**
-1. Goals
-1. Pretest
+1. Objectives
 2. Interviews
+3. Analysis
 
-# 1. Goals
-* Identify areas of improvement for the GitHub user profile
-* Get deeper understanding of the different use cases for the GitHub user profile
-* Identify target groups
+# 1. Objectives
+* Understanding more deeply the different use cases for the GitHub user profile (e.g. how the screening process via the GitHub user profile works today)
+* Finding out improvement possibilities for the GitHub user profile
+* Identification of target groups
 
 # 2. Interviews
 In total eight interviews were conducted during 2 weeks. The results are shown below
@@ -217,11 +215,23 @@ What would be also great to show if he helps others (stack overflow)
 -> integration would be nice
 # 3. Interview Analysis
 ## 3.1. Quantitative questions
-* GitHub is used: every few weeks on average
-* The GitHub user profile familiar: it is moderately familiar on average
-* The profile is used for screening job applicants on: a monthly basis on average
-* Finding out if the job applicant has the necessary technical qualifications is: moderately easy on average
-* Finding out if the job applicant is actively coding on the profile is: easy on average
-* Comparing two or more job applicants via the profile is: difficult on average
-* Recommending an "improved version" of the GitHub user profile as a supporting method for screening job applicants to others: nearly everybody
+* GitHub is used: **every few weeks on average**
+* The GitHub user profile familiar it is: **moderately familiar on average**
+* The profile is used for screening job applicants on: **a monthly basis on average**
+* Finding out if the job applicant has the necessary technical qualifications is: **moderately easy on average**
+* Finding out if the job applicant is actively coding on the profile is: **easy on average**
+* Comparing two or more job applicants via the profile is: **difficult on average**
+* Recommending an "improved version" of the GitHub user profile as a supporting method for screening job applicants to others: **yes on average**
 ## 3.2. Qualitative questions
+_Sorting each interview feedback into the objectives categories based on the number of mentions:_  
+### Use Cases
+1. clicking through every repository of the GitHub user to find out which coding languages they know and how good they are with them
+2. viewing how much each user contributed during the last year via the contribution diagram
+3. To compare job applicants, they open a browser window for each GitHub user and put them next to each other  
+### Improvement possibilities (sorted by 
+1. Overview of coding languages across all GitHub repositories and organizations with their respective number of bytes written (not only per repository)
+2. Display of the social recognition (e.g. the amount of followers for the user and the repositories)
+3. Practical experience, certificates , highest completed degree, and learned skills should be shown, like on LinkedIn
+### Target Groups
+* Human resources searches GitHub users that likely are a fit for the respective development team
+* Development team searches GitHub users that are highly skilled in software development (e.g. coding languages) they need
