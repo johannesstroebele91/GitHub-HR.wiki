@@ -93,6 +93,7 @@ _This is about find the right technology for this project. Further content will 
 ](https://homes.cs.washington.edu/~mernst/advice/version-control.html)
 * [Comparison of version-control software
 ](https://en.wikipedia.org/wiki/Comparison_of_version-control_software)
+* [Version Control Systems: Keep Your Code In Order](https://webinerds.com/version-control-systems-keep-your-code-in-order/)
 ***
 **Reason for choosing Git**
 * today it is most widely adopted VCS
