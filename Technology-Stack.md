@@ -1,20 +1,6 @@
-_This is about find the right technology for this project. Further content will be added later (e.g. JavaScript Frameworks, UI component library, web application deployment, versioning, ...)_
+_This page is about find the right technology for this project. The backend, database, server, and deployment section will be added later (due to the project being part of a relative small university course). A quick overview of the results can be found in the readme file_
 
-# 1. Overall
-* Frontend framework: Angular CLI version 9.0.5 (see below for comparison)
-* UI component library: Angular Material version 9.2.0
-* Version control system: Git
-* Git repository hosting: GitHub (see below for comparison)
-* Data source: GitHub GraphQL API v4 (previously GitHub REST API v3)
-* Data visualization tool: [ngx-charts](https://github.com/swimlane/ngx-charts) (see below for comparison)
-* Optional
-   * Database: MongoDB (see below for comparison)
-   * Nackend: Express.js (see below for comparison)
-   * Operating system: 
-   * Deployment: Netlify
-
-# 2. Comparisons 
-## 2.1. Frontend frameworks 
+# 1. Frontend frameworks 
 
 | Name    | Popularity | Fun/Learnability | Performacne | Out-of-box-dep | Flexibility | Debugging | Popularity (GER) |
 |---------|------------|------------------|-------------|----------------|-------------|-----------|----------------------|
@@ -44,7 +30,7 @@ _This is about find the right technology for this project. Further content will 
       * React is mostly used for mid-sized projects
       * Vue.js is due to its early development phase unrepresented in Germany. 
 
-## 2.2. UI component libraries
+# 2. UI component libraries
 * [Angular Material](https://material.angular.io/)
 * [NGX Bootstrap](https://valor-software.com/ngx-bootstrap/#/)
 * [NG Bootstrap (replacing Angular UI Bootstrap)](https://ng-bootstrap.github.io/#/home)
@@ -65,7 +51,7 @@ _This is about find the right technology for this project. Further content will 
 * ag-Grid could be used for easily creating responsive tables 
 * The other components libraries should be explored more deeply, but this is skipped here due to lack of time
 
-## 2.3. Version control systems
+# 3. Version control systems
 | Name          | Distributed-VCS                                                                                                                                                                                                                                                                                                                             | Centralized-VCS                                                                                                                   |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | Repository    | Is a distributed model without a central repository but has a complete local repository for every user                                                                                                                                                                                                                                            | Only one central repository which is the server                                                                                   |
@@ -100,18 +86,33 @@ _This is about find the right technology for this project. Further content will 
 * has the most features 
 * there are many free repository hosting providers
 
-## 2.4. Git hosting providers
+# 4. Git hosting providers
 
-## 2.5. Data sources
-
-## 2.6. Data visualization tools 
-1. [ngx-charts](https://github.com/swimlane/ngx-charts)
-2. [d3.js](https://medium.com/ag-grid/data-visualisation-for-enterprise-with-angular-and-d3-54165a2778a6)
-3. [Angular UI Tools Chart](https://www.angular-ui-tools.com/full-list-of-components/)
-4. [Angular nvD3](https://github.com/krispo/angular-nvd3)
-5. [ng2-charts](https://github.com/valor-software/ng2-charts)
-6. [Highcharts](https://github.com/gevgeny/angular2-highcharts)
-7. [Fusion Charts](https://github.com/fusioncharts/angular4-fusioncharts)
+# 5. Data sources
+ (previously [GitHub REST API v3](https://developer.github.com/v3/))
+[GitHub GraphQL API v4](https://developer.github.com/v4/)
+# 6. Data visualization tools 
+1. [ngx-charts](https://swimlane.github.io/ngx-charts/#/ngx-charts/bar-vertical)
+2. [Angular Bootstrap Charts](https://mdbootstrap.com/docs/angular/advanced/charts/)
+3. [DlChart](https://chtau.github.io/dlChartDoc/)
+4. [ng2-charts](https://valor-software.com/ng2-charts/)
+5. [ngx-echarts](https://xieziyu.github.io/ngx-echarts/)
+6. [canvasJS](https://canvasjs.com/angular-charts/)
+7. [d3.js](https://medium.com/ag-grid/data-visualisation-for-enterprise-with-angular-and-d3-54165a2778a6)
 ***
-References:
-[Angular UI tools](https://www.angular-ui-tools.com/blog/6-best-angular-charting-libraries/)
+References
+* [8 Best Angular Chart Libraries](https://www.ngdevelop.tech/best-angular-chart-libraries/)
+* [10 best Angular chart libraries](https://www.dunebook.com/angular-chart-library)
+***
+**Reason for choosing ngx-charts**
+* uses uses d3 for the excellent math functions, scales, axis and shape generators, etc
+* uses Angular to render and animate the SVG elements with all of its binding and speed goodness
+* allows to customize the styling using CSS
+
+# 7. Optional technology
+_This section will be added later and will be based probably on the [ME?N Stack](https://en.wikipedia.org/wiki/MEAN_(solution_stack))_
+* Database: (e.g. MongoDB)
+* Sever framework: (e.g. Express.js)
+* Reverse proxy: (e.g. NGINX)
+* Operating system: (e.g. Linux)
+* Deployment: (e.g. [Netlify](https://netlify.com/))
