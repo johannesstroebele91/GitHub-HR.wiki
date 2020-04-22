@@ -9,12 +9,10 @@
 * Identification of target groups
 
 # 2. Interviews
-In total eight interviews were conducted during 2 weeks. The results are shown below
+In total eight interviews were conducted during 3 weeks. The results are shown below
 ## 2.1. Unstructured Pretest
-### Participant
-* Software Development and UX Design intern
-* Information design student
-* Uses GitHub user profile frequently to apply for software development jobs
+### Target participant
+* Software development intern
 ### Results
 - wants coding languages of not only one GitHub repository, but all of them
 - wants the number of lines written in the respective coding languages
@@ -30,7 +28,7 @@ In total eight interviews were conducted during 2 weeks. The results are shown b
    - Pluralsight: Novice, Proficent, Expert
    - Find out if user knows code
 
-## 2.2. Ordinary Interviews
+## 2.2. Main Interviews
 ### Introduction
 Dear interviewee,
 
@@ -47,13 +45,15 @@ Johannes Ströbele
 
 ### Starting Questions
 **Which current job position do you have?**
-* CEO of a IoT company
-* Software development intern
-* CEO of a financial management software company
-* Intern in human resources
-* Senior Manager in a lighting solutions company
-* Software development intern
-* Intern in human resources
+1. CEO of a IoT company
+1. Software development intern
+2. CEO of a financial management software company
+3. Intern in human resources
+4. Senior Manager in a lighting solutions company
+5. Software development intern
+6. Intern in human resources
+7. Software Development interns
+8. Leader of human resources in the information technology area
 
 **What do you expect of a good profile for screening?**
 ***
@@ -75,39 +75,44 @@ photo, name, website, CV, certificates, project overviews, filter for coding lan
 Presentation of the skills of the applicant like on LinkedIn.
 *** 
 Job experience, last degree, additional qualifications if important for the job, focus areas should be shown (e.g. java)
+***
+* Which projects, which technologies, how big?
+* Which role does the person has?
+* What did she or he really do? Or only team members?
+* What is the focus?
 
 **Do you use GitHub on a daily basis?**
 * 5 point scale: from strongly disagree to strongly agree
 * Average: 3.00
-* Results: 2, 2, 2, 5, 2, 4, 4
+* Results: 2, 2, 2, 5, 2, 4, 4,3 
 
 **Is the GitHub user profile familiar to you?**
 * 5 point scale: from strongly disagree to strongly agree
-* Average: 3.00
-* Results: 2, 3, 3, 3, 2, 5, 3
+* Average: 3.13
+* Results: 2, 3, 3, 3, 2, 5, 3, 4
 
 **Do you use the profile for screening job applicants on a daily basis?**
 * 5 point scale: from strongly disagree to strongly agree
-* Average: 2.86
-* Results: 2, 2, 3, 3, 3, 3, 4
+* Average: 3.00
+* Results: 2, 2, 3, 3, 3, 3, 4, 4
 
 ### Main Questions
 _Please visit any GitHub user profile (e.g. https://github.com/johannesstroebele91/) and familiarise yourself with the content._
 
 **Is it easy to find out if the job applicant has the necessary technical qualifications on the GitHub user profile?**
 * 5 point scale: from very difficult to very easy
-* Average: 3.14
-* Results: 3, 3, 3, 2, 4, 4, 3
+* Average: 3.25
+* Results: 3, 3, 3, 2, 4, 4, 3, 4 
 
 **Is it easy to find out if the job applicant is actively coding on the profile?**
 * 5 point scale: from no to very yes
-* Average: 4.43
-* Results: 4, 4, 4, 5, 4, 5, 5
+* Average: 4.38
+* Results: 4, 4, 4, 5, 4, 5, 5, 4
 
 **Is it easy to compare two or more job applicants via the profile?**
 * 5 point scale: from very difficult to very easy
-* Average: 2.43
-* Results: 2, 2, 2, 2, 3, 2, 4
+* Average: 2.50
+* Results: 2, 2, 2, 2, 3, 2, 4, 3
 
 **What do you like about the profile?**
 ***
@@ -127,6 +132,10 @@ Especially the contributions graph makes it easy to see how active somebody code
 - Time view (Contributions in the last year)
 - Repository view, which technologies were used
 - stars are cool (social interaction)
+***
+* Overview is great
+* Contribution activity is great
+* Self explanatory
 
 **What don't you like and what would wish to improve?**
 ***
@@ -153,21 +162,22 @@ would be great to be able to filter certain coding languages, also via time (las
 - Not clear navigation
 - The most stared repos should be shown
 - Comparison is not that important
+***
+* Would like to have a mixture between LinkedIn and GitHub (companies she or he worked for)
+* Amount of coding a certain language via diagram
+* Comparison option would be great via amount of coding
 
 ### Concluding Questions
 **Would you recommend using an "improved version" of the GitHub user profile as a supporting method for screening job applicants?**
 * 5 point scale: from no to very yes
-* Average: 4.57
-* Results: 4, 5, 5, 3, 5, 5, 5
+* Average: 4.63
+* Results: 4, 5, 5, 3, 5, 5, 5, 5
 
 **What do you think of the GitHub profile in comparison to other ones?**
 ***
 I think that Ryte (online performance of websites) has a better dashboard. Many different data visualizations for the right use case, score point system that allows for direct comparison, and much more features are better than in the current GitHub user dashboard.
 ***
-Normale HR und Unternehmer nutzen es nicht
-Questionable which target group -> HR vs tech team. Wird schnell zu technisch -> Jemand der für viele Stellen sucht -> was will ich beim Techy genau anschauen
--> was macht das Attraktiv für jmd der weniger techisch unterwegs ist
--> Guideline mehr geben#
+Ordinary human resources and entrepreneurs in big firms rarely use it. Mostly the tech team that are able to verify the technical qualifications of the job applicant.
 didnt understand what pinned means -> pinned repo
 most important social count,
 explain difficult words in the new dashboard (what is a repo or project) -> tool tips! ->make it as easy as possible -> non-techie explanation
@@ -182,6 +192,8 @@ LinkedIn is good, but kinda fake (can be faked). GitHub shows your real work and
 Gitlab a little worse
 ***
 GitHub is currently 3, so neutral. Need to dig down for detailed explanation.
+***
+GitHub is top of the game
 
 **Anything else that you would like to share?**
 ***
@@ -233,7 +245,7 @@ _Sorting each interview feedback into the objectives categories based on the num
 
 ### Feature Improvement Possibilities
 1. Activity of the user during the last couple of months (e.g. does the user only code right before the job application or also before?) (6)
-2. Overview of coding languages across all GitHub repositories and organizations with their respective number of bytes written (not only per repository) (visualization with a pie chart) (5)
+2. Overview of coding languages across all GitHub repositories and organizations with their respective number of bytes written -> show their focus coding languages (not only per repository) (visualization with a pie chart) (6)
 3. Display of the social recognition (e.g. amount of collaboration, amount of of followers for the user and the repositories) (4)
 4. Comparing the user with other users (e.g. based on coding languages, score point system that allows for direct comparison, like on idealo or Amazon)(some say that comparison is not that important and they don't want to use a tool that compares users by e.g. bytes of a certain coding language) (3)
 5. Showing a rating for the code quality (e.g. based on a linter analysis or other methods) (1)
