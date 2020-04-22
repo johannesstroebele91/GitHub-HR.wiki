@@ -52,6 +52,7 @@ _This is about find the right technology for this project. Further content will 
 * [Angular Flex Layout](https://github.com/angular/flex-layout)
 * [Angular ag-Grid](https://www.ag-grid.com/)
 * [NG-Lightning](https://ng-lightning.github.io/)
+***
 **Resources**
 
 * [11 Angular Component Libraries You Should Know In 2019](https://blog.bitsrc.io/11-angular-component-libraries-you-should-know-in-2018-e9f9c9d544ff)
