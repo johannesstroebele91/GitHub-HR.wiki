@@ -112,9 +112,83 @@ functionalities
 * [Top GitHub Alternatives to Host Your Open Source Projects](https://itsfoss.com/github-alternatives/)
 * [12 Git Hosting Services Compared](https://www.git-tower.com/blog/git-hosting-services-compared/)
 
-# 5. Data sources
- (previously [GitHub REST API v3](https://developer.github.com/v3/))
-[GitHub GraphQL API v4](https://developer.github.com/v4/)
+# 5. Data collection possibilites
+## 5.1. Relevance
+* To create GitHub user dashboard, data about the GitHub user profile is necessary
+* Several solutions  profiles  order to get the necessary data about the GitHub user profiles:
+
+## 5.2. Understanding communication protocols
+### 5.2.1. HTTP
+**Explanation**
+* Before deciding on the API, basic understanding of HTTP is needed
+* Is crucial for the communication in application layer of the Open Systems Interconnection model
+* application-layer protocol for transmitting hypermedia documents, such as HTML 
+* In the past, the communication consisted of the client requesting and the server responding
+* Example: nothing happens, until the client clicks or navigates to the next page
+
+**Issues**
+* Sometimes the server wants to also request something from the client -> bidirectional communication
+* AJAX enables to update web pages without reloading the page (asynchronous data exchange)
+* Push or Comet used hacks to create the illusion that the server is sending data to the client. This is called long polling. The client opens an HTTP connection to the server which keeps it open until a response is sent. Whenever the server has new data that has to be sent, it transmits it as a response.
+* All these workarounds share the same problem though: they carry the overhead of HTTP
+* WebSocket as a solution
+   * it defines an API establishing “socket” connections between a web browser and a server
+   * In plain words: there is a persistent connection between the client and the server and both parties can start sending data at any time (two-way and real time communication)
+
+**Resources**
+* [Open Systems Interconnection model](https://en.wikipedia.org/wiki/OSI_model)
+* [Deep dive into WebSockets and HTTP](https://blog.sessionstack.com/how-javascript-works-deep-dive-into-websockets-and-http-2-with-sse-how-to-pick-the-right-path-584e6b8e3bf7)
+* [HTTP and Websockets](https://medium.com/platform-engineer/web-api-design-35df8167460)
+
+## 5.3. Data communication technologies
+* are mostly stateless (have not the ability to maintain their state on their own (so if you reload the page, everything is reseted)
+* most popular nowadays are APIs and Webhooks
+
+## 5.3.1. API
+   * does stuff when you ask it to
+   * General example; you send a text message to a friend and sends you a response
+   * Concrete example: you want a dashboard that shows every second analyzed Twitter posts (new posts every second)
+   * will place calls for data whether there’s been a data update response, or not
+   * when this happens you’re simply wasting resources
+   * if there is a limit the number of calls you make in a set time period, request errors will occur if you exceed it
+   * should be used if data changes constantly
+   * operations: GET, POST, PUT, and other HTTP methodologies
+   * **REST** 
+      * The API defines what data they provide and in what format you can get it
+      * accessible data is described as a linear list of endpoints that is decided by the API PROVIDERS
+      * if there is a limit the number of calls you make in a set time period, lead to large issues
+      * is very resource heavy (you get everything that the endpoint provides and cannot choose only certain data like with GraphQL)
+      * less complex then GraphQL
+      * [GitHub REST API v3](https://developer.github.com/v3/)
+   * **GraphQL**
+      * the client determines what data they want, how they want it, and in what format they want it in
+      * accessible data is described as a schema with relationships that YOU can decide
+      * additional complexity of implementing in comparison to REST
+      * advantageous because it typically delivers the smallest possible request (REST, on the other hand, typically sends everything it has all at once by default)
+      * [GitHub GraphQL API v4](https://developer.github.com/v4/)
+
+## 5.3.2. Webhook
+   * does stuff on it’s own when certain criteria is met or scenarios takes place
+   * General example; you tell you friend that he should notify you, if he organizes the next party
+   * Concrete example: only if a payment fails, a company gets a automated email via Stripe
+   * simply put, it’s an HTTP POST that is only triggered automatically when an event occurs (the external system you’re hooked to has a data update)
+   * reversal of the classic client-server relationship
+   * should be used if data doesn't change constantly and to perform smaller requests and tasks
+   * be aware, they aren’t used to regularly request data (never learn if something is borken)
+   * also, is gives less control over the total flow of data, as you have to accept the total data amount that’s available with the given update
+   * [GitHub Webhooks](https://developer.github.com/webhooks/)
+
+## 5.4. Choosing an API
+* Objectively, GraphQL would be the best fit for this project due to due GitHub having strict call and resource limits for get requests via their APIs. However, it is questionable if the effort for setting up the schemas takes too long for this small university project.  
+* A Webhook is not really needed, because the data of GitHub users does not change frequently, so a ordinary GET request via an API when pressing on the search user button, is sufficient  
+***
+**Resources**
+* [Webhook vs API](https://hackernoon.com/webhook-vs-api-whats-the-difference-8d41e6661652)
+* [GraphQL vs. REST](https://www.apollographql.com/blog/graphql-vs-rest-5d425123e34b)
+* [When to Use What: REST, GraphQL, Webhooks, & gRPC](https://nordicapis.com/when-to-use-what-rest-graphql-webhooks-grpc/)
+* [Understanding the capabilities of today’s web communication technologies](https://medium.com/platform-engineer/web-api-design-35df8167460)
+* [Comparisons of API Architectural Styles](https://www.moesif.com/blog/api-guide/comparisons-of-api-architectural-styles/)
+
 # 6. Data visualization tools 
 1. [ngx-charts](https://swimlane.github.io/ngx-charts/#/ngx-charts/bar-vertical)
 2. [Angular Bootstrap Charts](https://mdbootstrap.com/docs/angular/advanced/charts/)
