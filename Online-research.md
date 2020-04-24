@@ -3,9 +3,9 @@ _This online research supports the creation of the concept and design for the Gi
 **Table of Contents**
 - [1. User profile of git hosting providers](#1-user-profile-of-git-hosting-providers)
 - [2. Redesigns](#2-redesigns)
-- [3. Other inspirations](#3-other-inspirations)
-- [4. Product comparison websites](#4-product-comparison-websites)
-- [5. Job application platforms](#5-job-application-platforms)
+- [3. Product comparison websites](#3-product-comparison-websites)
+- [4. Job application platforms](#4-job-application-platforms)
+- [5. Other inspirations](#5-other-inspirations)
 
 # 1. User profile of git hosting providers
 ## 1.1 GitHub
@@ -65,38 +65,19 @@ Resources
 ***
 Resource: [Redesigning Github by Nikita Prokopov](https://tonsky.me/blog/github-redesign/)
 
-# 3. Other inspirations
-## 3.1. GitHub homepage by Vladimir Gruev
-![GitHub homepage by Vladimir Gruev https://dribbble.com/shots/10410812-GitHub-Homepage](https://cdn.dribbble.com/users/774375/screenshots/10410812/media/f953687b14c0438914088f3f1f4da370.png)
-
-Resource: [GitHub homepage by Vladimir Gruev](https://dribbble.com/shots/10410812-GitHub-Homepage)
-## 3.2. GitHub landing page by Anwar Hossain
-![GitHub homepage by Anwar Hossain https://dribbble.com/shots/3435993-Github-Landing-Page](https://cdn.dribbble.com/users/537594/screenshots/3435993/them.jpg)
-
-Resource: [GitHub homepage by Anwar Hossain](https://dribbble.com/shots/3435993-Github-Landing-Page)
-
-## 3.2 Portfolio websites
-* [Charles Haggas](https://charleshaggas.com/)
-* [Niño Ross Rodriguez](https://www.infiniteimaginations.co/#/hello/)
-* [Brittany Chiang](https://brittanychiang.com/)
-## 3.2. Company websites
-* [abstract](https://www.abstract.com/)
-* [stripe](https://stripe.com/de)
-* [stripe billing](https://stripe.com/en-de/billing)
-
-# 4. Product comparison websites
+# 3. Product comparison websites
 _The interviews revealed, that the future users of the GitHub dashboard want to compare users more easily. Therefore, researching comparison websites is necessary:_
-## 4.1. Amazon product comparison
+## 3.1. Amazon product comparison
 ![Amazon product comparison ](https://prod-university-library.s3.amazonaws.com/uploads/example/image/87/Product_Comparison_from_Amazon.png)
 Reference: [Amazon](https://www.amazon.com/)
-## 4.2. DxOMark product comparison
+## 3.2. DxOMark product comparison
 ![DxOMark](https://cdn.dxomark.com/var/ezwebin_site/storage/images/media/images/versus_0110/148409-1-eng-US/Versus_01.jpg)
 Reference: [DXOMARK](https://www.dxomark.com/)
-## 4.3. skeeled employee comparison
+## 3.3. skeeled employee comparison
 ![skeeled](https://images.ctfassets.net/gqf2g5bnzslm/hbgkuznl22mtCPOFyyPFZ/2c947cc21f7941f7e2bcd5c2254d66d0/anim4.png)
 Reference: [skeeled](https://www.skeeled.com/)
 
-# 5. Job application platforms
+# 4. Job application platforms
 _The interview revealed that the GitHub dashboard could be improved by incorporating features of non-technical job application platforms. Therefore, several were examined:_
 ## 4.1. LinkedIn
 ![LinkedIn](https://blog.linkedin.com/content/dam/blog/en-us/corporate/blog/2018/april/Top_Card.jpg)
@@ -106,3 +87,20 @@ Reference: [LinkedIn](https://www.linkedin.com/)
 ## 4.2. Xing
 ![Xing](https://heise.cloudimg.io/width/1019/q50.png-lossy-50.webp-lossy-50.foil1/_www-heise-de_/imgs/18/1/0/4/7/9/8/3/xing-profil-0436af268cd1409f.png)
 Reference: [Xing](https://www.xing.com/)
+
+# 5. Other inspirations
+## 5.1. GitHub homepage by Vladimir Gruev
+![GitHub homepage by Vladimir Gruev https://dribbble.com/shots/10410812-GitHub-Homepage](https://cdn.dribbble.com/users/774375/screenshots/10410812/media/f953687b14c0438914088f3f1f4da370.png)
+Resource: [GitHub homepage by Vladimir Gruev](https://dribbble.com/shots/10410812-GitHub-Homepage)
+## 5.2. GitHub landing page by Anwar Hossain
+![GitHub homepage by Anwar Hossain https://dribbble.com/shots/3435993-Github-Landing-Page](https://cdn.dribbble.com/users/537594/screenshots/3435993/them.jpg)
+Resource: [GitHub homepage by Anwar Hossain](https://dribbble.com/shots/3435993-Github-Landing-Page)
+
+## 5.2 Portfolio websites
+* [Charles Haggas](https://charleshaggas.com/)
+* [Niño Ross Rodriguez](https://www.infiniteimaginations.co/#/hello/)
+* [Brittany Chiang](https://brittanychiang.com/)
+## 5.2. Company websites
+* [abstract](https://www.abstract.com/)
+* [stripe](https://stripe.com/de)
+* [stripe billing](https://stripe.com/en-de/billing)
