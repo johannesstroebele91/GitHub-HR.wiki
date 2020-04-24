@@ -4,7 +4,8 @@ _This online research supports the creation of the concept and design for the Gi
 - [1. User profile of git hosting providers](#1-user-profile-of-git-hosting-providers)
 - [2. Redesigns](#2-redesigns)
 - [3. Other inspirations](#3-other-inspirations)
-- [4. Product-comparison websites](#4-product-comparison-websites)
+- [4. Product comparison websites](#4-product-comparison-websites)
+- [5. Job application platforms](#5-job-application-platforms)
 
 # 1. User profile of git hosting providers
 ## 1.1 GitHub
