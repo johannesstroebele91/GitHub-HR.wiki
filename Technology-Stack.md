@@ -1,5 +1,14 @@
 _This is a collection of the decisions regarding the right technology for this project. If enough time is left, a backend will be setup and therefore, explanations will be added (e.g. server, database, server, deployment). This is due to the project being part of a relatively small university course. A quick overview of the results can be found in the readme file_
 
+**Table of Contents**
+- [1. Frontend frameworks](#1-frontend-frameworks)
+- [2. UI component libraries](#2-ui-component-libraries)
+- [3. Version control systems](#3-version-control-systems)
+- [4. Free Git hosting providers](#4-free-git-hosting-providers)
+- [5. Data collection possibilites](#5-data-collection-possibilites)
+- [6. Data visualization tools](#6-data-visualization-tools)
+- [7. Optional technology](#7-optional-technology)
+
 # 1. Frontend frameworks 
 
 | Name    | Popularity | Fun/Learnability | Performance | Out-of-box-dep | Flexibility | Debugging | Popularity (GER) |
