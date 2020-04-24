@@ -1,4 +1,4 @@
-_This analysis supports the creation of the concept and design for the GitHub user dashboard. Therefore, the functions and design of GitHub and its competitors were examined as follows:_
+_This online research supports the creation of the concept and design for the GitHub user dashboard. Therefore, git hosting providers, redesigns of GitHub, and other web application inspirations were examined as follows:_
 
 # 1. User profile of git hosting providers
 ## 1.1 GitHub
@@ -56,4 +56,15 @@ Resources
 Resource: [Redesigning Github by Nikita Prokopov](https://tonsky.me/blog/github-redesign/)
 
 ## 3. Other inspirations
-_Follows later_
+## 3.1. GitHub homepage by Vladimir Gruev
+![GitHub homepage by Vladimir Gruev https://dribbble.com/shots/10410812-GitHub-Homepage](https://cdn.dribbble.com/users/774375/screenshots/10410812/media/f953687b14c0438914088f3f1f4da370.png)
+***
+Resource: [GitHub homepage by Vladimir Gruev](https://dribbble.com/shots/10410812-GitHub-Homepage)
+
+![Portfolio website by CHARLES HAGGAS https://charleshaggas.com](https://charleshaggas.com/
+![Portfolio website by Niño Ross Rodriguez https://www.infiniteimaginations.co/#/hello/](https://www.infiniteimaginations.co/#/hello//
+![Portfolio website by Niño Ross Rodriguez https://www.infiniteimaginations.co/#/hello/](https://www.infiniteimaginations.co/#/hello//
+![Portfolio website by Brittany Chiang https://www.infiniteimaginations.co/#/hello/](https://www.infiniteimaginations.co/#/hello//
+![Website of the company abstract https://www.abstract.com/](https://www.abstract.com/)
+![Website of the company stripe https://stripe.com/en-de/billing](https://stripe.com/en-de/billing)
+![Website of the company stripe https://stripe.com/de](https://stripe.com/de)
