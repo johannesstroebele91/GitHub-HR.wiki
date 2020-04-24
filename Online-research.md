@@ -1,5 +1,11 @@
 _This online research supports the creation of the concept and design for the GitHub user dashboard. Therefore, git hosting providers, redesigns of GitHub, and other web application inspirations were examined as follows:_
 
+**Table of Contents**
+- [1. User profile of git hosting providers](#1-user-profile-of-git-hosting-providers)
+- [2. Redesigns](#2-redesigns)
+- [3. Other inspirations](#3-other-inspirations)
+- [4. Product-comparison websites](#4-product-comparison-websites)
+
 # 1. User profile of git hosting providers
 ## 1.1 GitHub
 _The profile of the Johannes Stroebele was analyzed for convenience: [GitHub user profile of Johannes Stroebele](https://github.com/johannesstroebele91/)_
@@ -14,7 +20,7 @@ _The profile of the Johannes Stroebele was analyzed for convenience: [GitHub use
    * colours: black and white
    * font: system ui (san-serif)
 
-# 1.2. GitLab user profile
+## 1.2. GitLab user profile
 _The profile of the Johannes Stroebele was analyzed for convenience: [GitLab user profile of Johannes Stroebele](https://gitlab.mi.hdm-stuttgart.de/js349)_
 ![User profile of GitLab](https://about.gitlab.com/images/11_4/user-profile-redesign.png)
 * general information in top header: name, username, profile picture
@@ -26,7 +32,7 @@ _The profile of the Johannes Stroebele was analyzed for convenience: [GitLab use
    * colours: dark blue and white
    * font: system ui (san-serif)
 
-# 1.3 Bitbucket user profile
+## 1.3 Bitbucket user profile
 _Does not have a real public profile and is therefore skipped_
 
 # 2. Redesigns
@@ -58,7 +64,7 @@ Resources
 ***
 Resource: [Redesigning Github by Nikita Prokopov](https://tonsky.me/blog/github-redesign/)
 
-## 3. Other inspirations
+# 3. Other inspirations
 ## 3.1. GitHub homepage by Vladimir Gruev
 ![GitHub homepage by Vladimir Gruev https://dribbble.com/shots/10410812-GitHub-Homepage](https://cdn.dribbble.com/users/774375/screenshots/10410812/media/f953687b14c0438914088f3f1f4da370.png)
 
@@ -76,3 +82,15 @@ Resource: [GitHub homepage by Anwar Hossain](https://dribbble.com/shots/3435993-
 * [abstract](https://www.abstract.com/)
 * [stripe](https://stripe.com/de)
 * [stripe billing](https://stripe.com/en-de/billing)
+
+# 4. Product comparison websites
+_The interviews revealed, that the future users of the GitHub dashboard want to compare users more easily. Therefore, researching comparison websites is necessary:_
+## 4.1. Amazon product comparison
+![Amazon product comparison ](https://prod-university-library.s3.amazonaws.com/uploads/example/image/87/Product_Comparison_from_Amazon.png)
+Reference: [Amazon](https://www.amazon.com/)
+## 4.2. DxOMark product comparison
+![DxOMark](https://cdn.dxomark.com/var/ezwebin_site/storage/images/media/images/versus_0110/148409-1-eng-US/Versus_01.jpg)
+Reference: [DXOMARK](https://www.dxomark.com/)
+## 4.3. skeeled employee comparison
+![skeeled](https://images.ctfassets.net/gqf2g5bnzslm/hbgkuznl22mtCPOFyyPFZ/2c947cc21f7941f7e2bcd5c2254d66d0/anim4.png)
+Reference: [skeeled](https://www.skeeled.com/)
