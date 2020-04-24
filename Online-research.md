@@ -94,3 +94,14 @@ Reference: [DXOMARK](https://www.dxomark.com/)
 ## 4.3. skeeled employee comparison
 ![skeeled](https://images.ctfassets.net/gqf2g5bnzslm/hbgkuznl22mtCPOFyyPFZ/2c947cc21f7941f7e2bcd5c2254d66d0/anim4.png)
 Reference: [skeeled](https://www.skeeled.com/)
+
+# 5. Job application platforms
+_The interview revealed that the GitHub dashboard could be improved by incorporating features of non-technical job application platforms. Therefore, several were examined:_
+## 4.1. LinkedIn
+![LinkedIn](https://blog.linkedin.com/content/dam/blog/en-us/corporate/blog/2018/april/Top_Card.jpg)
+![LinkedIn user skills](https://i.ytimg.com/vi/9HMy5F2U9nM/maxresdefault.jpg
+)
+Reference: [LinkedIn](https://www.linkedin.com/)
+## 4.2. Xing
+![Xing](https://heise.cloudimg.io/width/1019/q50.png-lossy-50.webp-lossy-50.foil1/_www-heise-de_/imgs/18/1/0/4/7/9/8/3/xing-profil-0436af268cd1409f.png)
+Reference: [Xing](https://www.xing.com/)
