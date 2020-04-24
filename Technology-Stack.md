@@ -1,4 +1,4 @@
-_This page is about found the right technology for this project. The backend, database, server, and deployment section will be added later (due to the project being part of a relatively small university course). A quick overview of the results can be found in the readme file_
+_This page is about deciding on the right technology for this project. If enough time is left, a backend will be setup and therefore, explanations will be added (e.g. server, database, server, deployment). This is due to the project being part of a relatively small university course. A quick overview of the results can be found in the readme file_
 
 # 1. Frontend frameworks 
 
