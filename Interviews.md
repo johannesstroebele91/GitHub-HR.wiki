@@ -13,6 +13,7 @@ In total eight interviews were conducted during 3 weeks. The results are shown b
 ## 2.1. Unstructured Pretest
 **Target participant**
 Software development intern
+
 **Results**
 - wants coding languages of not only one GitHub repository, but all of them
 - wants the number of lines written in the respective coding languages
