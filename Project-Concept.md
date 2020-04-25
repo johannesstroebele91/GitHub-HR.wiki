@@ -1,17 +1,17 @@
-_Based on all the different research, this page is concerned with providing a design concept. This page is still under construction._
+_This page is concerned with the concept of this project_
 
-# 1. Resources
-- [Interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews)
-- [Online research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-research)
-- [Project goal](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Project-Goal)
+**Table of contents**
 
-# 2. Practical Application
-- Relevance: Software development job applicants often send a link to their GitHub account to show their portfolio to showcase their development knowledge. The [eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews) suggest that Human Resources face problems using the vast amount of user data on the GitHub profile for screening job applicants.   
+# 1. Main supporting research
+_In order to create a good design concept, a comprehensive research was necessary_
+* [Scientific relevance:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Project-Goal): examines the scientific reason for creating this project 
+* [Online research:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-research) in order to build not build a solution twice, one that nobody needs, or a inadequate on, a comprehensive online research was conducted 
+* [8 interviews:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews) 
+because online research is often outdated and doesn't represent the opinion of the respective target group, eight interviews were conducted
+
+# 2. Solution approach
+* Relevance: Software development job applicants often send a link to their GitHub account to show their portfolio to showcase their development knowledge. The [eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews) suggest that Human Resources face problems using the vast amount of user data on the GitHub profile for screening job applicants.   
 - Solution: Support human resources during the screening process by visualizing the user data from GitHub on a dashboard in an easy to understand manner.
-***
-Ressource:
-* [Eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews)
-* [Online research - TODO: add link](a)
 
 # 3. Target Group
 The [eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews) revealed that human resources and the development team are main target group for the GitHub user dashboard. The job applicants that apply at the company and sent their portfolio are the sub target group:
