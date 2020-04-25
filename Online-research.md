@@ -66,7 +66,7 @@ Resources
 Resource: [Redesigning Github by Nikita Prokopov](https://tonsky.me/blog/github-redesign/)
 
 # 3. Product comparison websites
-_The interviews revealed, that the future users of the GitHub dashboard want to compare users more easily. Therefore, researching comparison websites is necessary:_
+_The [interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews) revealed, that the future users of the GitHub dashboard want to compare users more easily. Therefore, researching comparison websites is necessary:_
 ## 3.1. Amazon product comparison
 ![Amazon product comparison ](https://prod-university-library.s3.amazonaws.com/uploads/example/image/87/Product_Comparison_from_Amazon.png)
 Reference: [Amazon](https://www.amazon.com/)
