@@ -44,10 +44,10 @@ _Create an external web dashboard for companies, which will:_
 * provide a side by side comparison of GitHub user profiles
 
 # 5. Target Group
-The [eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews) revealed the following target groups:
+The [eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews) revealed the following target groups. The development team was chosen as the main target group, because they profit the most from the dashboard and were the most willing to recommend such a dashboard:_
 
 ## 5.1. Development team
-* either the whole team or the team lead, the job applicant will work for in the future
+* either the whole team, the team lead, or the chief technology officer, the job applicant will work for in the future
 * screen only a few job applicants that were preselected by human resources
 * need more detailed information
 * can verify the technical knowledge of the user via the GitHub profile
