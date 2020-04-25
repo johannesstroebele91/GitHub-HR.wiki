@@ -1,9 +1,9 @@
-_STILL UNDER CONSTRUCTION
+_STILL UNDER CONSTRUCTION_
 * https://webflow.com/blog/the-web-design-process-in-7-simple-steps
 * PRODUCT DESIGN GUIDE -> MACHEN!!! https://www.smashingmagazine.com/2018/01/comprehensive-guide-product-design/
 * https://webflow.com/blog/the-web-design-process-in-7-simple-steps
 * https://www.digitaldoughnut.com/articles/2016/october/7-phases-of-web-design-process
-* PROCESS AUF README EVTL ODER AUF HOME IM WIKI????_
+* PROCESS AUF README EVTL ODER AUF HOME IM WIKI???
 
 **Table of Contents**
 
