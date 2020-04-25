@@ -7,7 +7,6 @@ _This page is concerned with the concept of this project_
 - [4. Solution approach](#4-solution-approach)
 - [5. Target Group](#5-target-group)
 - [6. User Needs](#6-user-needs)
-- [7. Information Architecture](#7-information-architecture)
 
 # 1. Supporting research
 _In order to create a good design concept, a comprehensive research was necessary_
@@ -111,15 +110,3 @@ _THIS SECTION IS UNDER CONSTRUCTION: The GitHub user dashboard should satisfy ma
 Resources:
 * [Unified theory of acceptance and use of technology](http://www.vvenkatesh.com/wp-content/uploads/2015/11/Venkatesh_Thong_Xu_MISQ_forthcoming.pdf)
 * [Measures of effectiveness, efficiency and satisfaction](https://www.researchgate.net/figure/Measures-of-effectiveness-efficiency-and-satisfaction_tbl1_304107978/download)
-
-# 7. Information Architecture
-_THIS SECTION IS UNDER CONSTRUCTION:_
-- Tabelle: Logo, Name, Preis, Art, Fälligkeit
-- Add-Function
-- Backend-Logik: monatl., jährl.
-- Overview: kummulierter Preis pro Monat
-- Login (Keine Registierung nötig)
-- Visualsierungen
-    - Kreisdiagramm
-    - Balkendiagram
-    - Linien-Diagram mit Legende
