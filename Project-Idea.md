@@ -1,4 +1,4 @@
-_This page is concerned with the concept of this project_
+_This page is concerned with the explaining the idea for project_
 
 **Table of contents**
 - [1. Supporting research](#1-supporting-research)
@@ -9,12 +9,13 @@ _This page is concerned with the concept of this project_
 - [6. User Needs](#6-user-needs)
 
 # 1. Supporting research
-_ To create a good design concept, comprehensive research was necessary_
+_ To create a good project idea, a comprehensive research was necessary_
 * [Scientific relevance:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Project-Goal): describes why this project is important for science (due to the project being developed for a university course)
 * [8 interviews:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews) to pinpoint the needs that users have and exploring the target group, eight interviews were conducted
 * [Online research:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-research) based on the findings of the interviews, comprehensive online research was conducted to explore the user needs more deeply and avoid build a solution twice
 
 # 2. Scientific relevance
+_This project is part of a university lecture. Therefore, it is important that it also has scientific value. This value is explained below_
 ## 2.1. Users are overwhelmed by big data
 - Challenge: it is difficult for people to understand the vast amount of the so-called _Big Data_
 - Solution: help users to understand faster and easily such complex data by using appropriate data visualizations methods
