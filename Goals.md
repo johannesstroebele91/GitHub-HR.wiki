@@ -74,9 +74,6 @@ _The GitHub user dashboard should satisfy mainly the needs of the main target gr
 * coding activity: daily, monthly, last year, number of commits (8 interview mentions)
 * basic profile information: real name, username, number of repositories, number of followers, pinned repositories, profile picture, website, ... (7 interview mentions)
 * more detailed technical information about coding (dig up information from the individual projects) (6 interview mentions)
-* easy access all repositories: to be able to go deep into the data (4 interview mentions)
-* most stared repositories (1 interview mentions)
-* organizations: name, languages used in commits to organization, amount of contributions (1 interview mentions)
 * version control usage: branches, number of commits, ... (1 interview mentions)
 ***
 _Optional: not the focus of this project_
@@ -90,9 +87,12 @@ _Optional: not the focus of this project_
 * comparison of two or three job applicants: bytes written, coding languages, repositories, stars,  (6 interview mentions)
 * display social recognition: e.g. collaborations via organizations or repositories, followers for the user and the repositories) (4 interview mentions)
 * comparison via score point system like on [DxOMark](https://www.dxomark.com/) (the opinion of one interviewee was they find a score system for job applicants not socially acceptable (4 interview mentions)
+* most stared repositories (1 interview mentions)
+* organizations: name, languages used in commits to organization, amount of contributions (1 interview mentions)
 
 ## 5.3. Competence
 * data visualizations to make complex data easier to understand: e.g. diagrams, screenshots (4 interview mentions)
+* easy access all repositories: to be able to go deep into the data (4 interview mentions)
 * easy to understand navigation: e.g. sidebar instead of top bar with tabs, because of complexity (4 interview mentions)
 * tooltips and descriptions to explain difficult technical terms (3 interview mentions)
 * improve overall structure: LinkedIn is a lot easier to understand quickly and more intuitive (e.g. profile should look more like a profile) (3 interview mentions)
