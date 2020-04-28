@@ -9,21 +9,34 @@ _The concept, which should provide the basis for the design and the development,
 - [6. Testing](#6-testing)
 
 # Supporting material
-_To create a decent concept, a well thought out process needs to established. This was done using the following references:_
+**Concept-Creation-Process**
+
+_A 6-steps-process was established to create a good concept. This was done using the following references:_
 * [7 simple steps to the web design process](https://webflow.com/blog/the-web-design-process-in-7-simple-steps)
 * [Comprehensive Guide To Product Design
  ](https://www.smashingmagazine.com/2018/01/comprehensive-guide-product-design/)
 * [7 Phases of Web Design Process](https://www.digitaldoughnut.com/articles/2016/october/7-phases-of-web-design-process)
 
-# 1. User Journey Mapping
-_In order to create a decent information architecture, the most important user journeys should be known. These are visualization of the process that a person goes through in order to accomplish a goal. Several essential series of user steps and actions in a timeline skeleton are listed below:_
-1. Login (Keine Registierung nötig)
-1.1. Situation, Motivation, Outcome
-1.2.
-1.3.
-2. Comparing job applicants
-3. Evaluating technical quali of one job applicant
+**Research**
 
+_The follow research was conducted to support the creation of the concept:_
+* [Project goals](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Goals/)
+* [8 interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews)
+* [Online research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research)
+
+
+# 1. User Journey Mapping
+_User journeys are the steps that users take to accomplish their goals. They are helpful for the creation of the information architecture, because they make it easier to identify the different pages and the flow of users. The most important user journeys were identified based on the [interview results](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews#3-results):_
+1. Verifying the technical qualifications of a GitHub user
+* search for user via user name
+* examine the presented information: general information, coding languages, contributions frequency, repositories, organizations, social recognition (followers, most stared repositories), self-generated coding score (optional)
+* decide on the technical qualification of the user
+2. Comparing the the technical qualifications of GitHub users
+* search of the first user via the username
+* click on the button "Compare user"
+* search for another user
+* examine the presented information: general information, coding languages, contributions frequency, repositories, organizations, social recognition (followers, most stared repositories), self-generated coding score (optional)
+* decide which user has the better technical qualifications
 
 # 2. Information Architecture
 _ Defines how the content and features interrelate. users to understand where they are and where the information they want is in relation to their current position. The goal is to structure the application in such a manner that users can easily understand how they can get what they want. the a hierarchies navigation, hierarchies and categorizations._
