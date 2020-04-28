@@ -26,7 +26,7 @@ _The follow research was conducted to support the creation of the concept:_
 
 
 # 1. User Journey Mapping
-_User journeys are the steps that users take to accomplish their goals. They are helpful for the creation of the information architecture, because they make it easier to identify the different pages and the flow of users. The most important user journeys were identified based on the [interview results](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews#3-results):_
+_User journeys are the steps that users take to accomplish their goals. They are helpful for the creation of the information architecture, because they make it easier to identify the different pages and the flow of users. The user journeys were mainly identified based on the [interview results](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews#3-results):_
 1. Verifying the technical qualifications of a GitHub user
 * search for user via user name
 * examine the presented information: general information, coding languages, contributions frequency, repositories, organizations, social recognition (followers, most stared repositories), self-generated coding score (optional)
@@ -39,15 +39,16 @@ _User journeys are the steps that users take to accomplish their goals. They are
 * decide which user has the better technical qualifications
 
 # 2. Information Architecture
-_ Defines how the content and features interrelate. users to understand where they are and where the information they want is in relation to their current position. The goal is to structure the application in such a manner that users can easily understand how they can get what they want. the a hierarchies navigation, hierarchies and categorizations._
+_Defines how the page hierarchy of an application looks like and how the pages interrelate. A well established architecture makes it easier for user to find what they want by appropriately 
+categorizing the pages. 
+
+# 3. Wireframe mockup
+_The visual guide that represents a page’s structure, as well as its hierarchy and key elements (all other details come later). With a with paper prototype._
 * Pen/pencil and paper
 * Balsamiq
 * Moqups
 * Sketch
 * Figma
-
-# 3. Wireframe mockup
-_The visual guide that represents a page’s structure, as well as its hierarchy and key elements (all other details come later). With a with paper prototype._
 
 # 4. Content
 _Writing text that is easy to understand and satisfies the information need of users. It advantageous to keep search engine optimization (SEO) in mind:_
