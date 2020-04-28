@@ -5,4 +5,4 @@ _This wiki consists of the research, concept, and design this GitHub web dashboa
 4. [Interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews)
 5. [Online Research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research)
 6. [Concept](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Concept)
-7. [Design](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Design]
+7. [Design](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Design)
