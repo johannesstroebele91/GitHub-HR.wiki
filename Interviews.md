@@ -1,7 +1,7 @@
 **Table of Contents**
-1. Objectives
-2. Interviews
-3. Analysis
+- [1. Objectives](#1-objectives)
+- [2. Interviews](#2-interviews)
+- [3. Interview Analysis](#3-interview-analysis)
 
 # 1. Objectives
 * Understanding more deeply the different use cases for the GitHub user profile (e.g. how the screening process via the GitHub user profile works today)
