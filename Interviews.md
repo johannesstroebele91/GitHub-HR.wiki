@@ -1,7 +1,7 @@
 **Table of Contents**
 - [1. Objectives](#1-objectives)
 - [2. Interviews](#2-interviews)
-- [3. Interview Analysis](#3-interview-analysis)
+- [3. Results](#3-results)
 
 # 1. Objectives
 * Understanding more deeply the different use cases for the GitHub user profile (e.g. how the screening process via the GitHub user profile works today)
@@ -227,7 +227,7 @@ Stay open, don't fixate on one solution.
 ***
 What would be also great to show if he helps others (stack overflow)
 -> integration would be nice
-# 3. Interview Analysis
+# 3. Results
 ## 3.1. Quantitative questions
 * GitHub is used: _every few weeks on average_
 * The GitHub user profile familiar it is: _moderately familiar on average_
