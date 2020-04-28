@@ -1,4 +1,4 @@
-_This page is concerned with the explaining the idea for project_
+_This page is concerned with the explaining the goals for this project_
 
 **Table of contents**
 - [1. Supporting research](#1-supporting-research)
@@ -9,7 +9,7 @@ _This page is concerned with the explaining the idea for project_
 - [6. User Needs](#6-user-needs)
 
 # 1. Supporting research
-_ To create a good project idea, a comprehensive research was necessary_
+_To define a good project goal, a comprehensive research was necessary_
 * [Scientific relevance:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Project-Goal): describes why this project is important for science (due to the project being developed for a university course)
 * [8 interviews:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews) to pinpoint the needs that users have and exploring the target group, eight interviews were conducted
 * [Online research:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-research) based on the findings of the interviews, comprehensive online research was conducted to explore the user needs more deeply and avoid build a solution twice
@@ -31,15 +31,15 @@ Resources:
 Resource: [What Does Big Data Look Like? Visualization Is Key for Humans](https://www.wired.com/insights/2014/01/big-data-look-like-visualization-key-humans/)
 
 # 3. Project relevance
-_the scientific user challenges mentioned before are studied based on the following practical case study_ 
-* companies often encounter many challenges during the technical screening process of the GitHub portfolio from software development job applicants, which was verified by conducting [interviews with business professionals](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews)
-* Examples
+_The scientific user challenges mentioned before are studied based on the following practical challenges that tech companies often face:_
+* verifying the technical qualifications of software development job applicants based on their GitHub portfolio, [validated by the interviews with business professionals](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews)
    * they struggle to examine the vast amount of data on GitHub user profiles in efficiently and effectively (e.g. bytes of code written in a language in descending order) 
    * it is difficult to compare the profiles side-by-side (they need to open up profiles in separate windows
 
 # 4. Solution approach
-_Create an external web dashboard for companies, which will:_
-* display the technical qualifications of GitHub users with appropriate and easy to understand data visualization methods
+_Create an web dashboard for companies that:_
+* that enables user to understand the technical qualifications of GitHub users
+* use methods like data visualization to make complex data more easy to understand (choose the right method for the right context)
 * leverage all information on the profile that is relevant for the technical screening process
 * provide a side by side comparison of GitHub user profiles
 
@@ -69,7 +69,7 @@ The [eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashboa
    * showcase their technical knowledge to companies
 
 # 6. User Needs
-_The GitHub user dashboard should satisfy mainly the needs of the main target group. The development team. The identified needs from the [interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews) were categorized, to get a better overview. The categorization was done based on a user experience model. It originates from the [Unified theory of acceptance and use of technology](http://www.vvenkatesh.com/wp-content/uploads/2015/11/Venkatesh_Thong_Xu_MISQ_forthcoming.pdf) and [Measures of effectiveness, efficiency, and satisfaction](https://www.researchgate.net/figure/Measures-of-effectiveness-efficiency-and-satisfaction_tbl1_304107978/download) model. The most important categories are usefulness, social influence, competence, and security._
+_The GitHub user dashboard should satisfy mainly the needs of the main target group. The development team. The identified needs from the [interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews) were categorized, to get a better overview. The categorization was done based on a user experience model. It originates from the [Unified theory of acceptance and use of technology](http://www.vvenkatesh.com/wp-content/uploads/2015/11/Venkatesh_Thong_Xu_MISQ_forthcoming.pdf) and [Measures of effectiveness, efficiency, and satisfaction](https://www.researchgate.net/figure/Measures-of-effectiveness-efficiency-and-satisfaction_tbl1_304107978/download) model. The most important categories are usefulness, social influence, competence, and security. The goal of the web dashboard to satisfy most of these needs._
 
 ## 6.1. Usefulness
 * coding activity: daily, monthly, last year, number of commits (8 interview mentions)
