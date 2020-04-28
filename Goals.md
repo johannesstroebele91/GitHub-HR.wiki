@@ -6,7 +6,8 @@ _This page is concerned with the explaining the goals for this project_
 - [3. Project relevance](#3-project-relevance)
 - [4. Solution approach](#4-solution-approach)
 - [5. Target Group](#5-target-group)
-- [6. User Needs](#6-user-needs)
+- [6. Persona](#6-persona)
+- [7. User Needs](#7-user-needs)
 
 # 1. Supporting research
 _To define a good project goal, a comprehensive research was necessary_
@@ -68,7 +69,7 @@ The [eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashboa
    * realizing their own projects
    * showcase their technical knowledge to companies
 
-6. Persona
+# 6. Persona
 _A persona helps to get a deeper understanding of the target group. This is achieved by creating a fictional, yet realistic, description of a typical target user of the product. The persona for this project is stated as follows:_
 
 **Tim Peterson**
