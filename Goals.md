@@ -9,7 +9,7 @@ _This page is concerned with the explaining the goals for this project_
 - [6. Persona](#6-persona)
 - [7. User Needs](#7-user-needs)
 
-# 1. Supporting material
+# Supporting material
 _To define a good project goal, a comprehensive research was necessary_
 * [Scientific relevance:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Project-Goal): describes why this project is important for science (due to the project being developed for a university course)
 * [8 interviews:](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews) to pinpoint the needs that users have and exploring the target group, eight interviews were conducted
