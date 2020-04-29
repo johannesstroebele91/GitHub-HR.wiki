@@ -16,7 +16,7 @@ _This is a sample GitHub user page [GitHub user profile of Johannes Stroebele](h
 * pinned personal repositories in card boxes (maximum of four)
 * daily contribution for the last year in a chart 
 * detailed description of the last contribution activity in a table
-* Design
+* design
    * style: minimalistic flat-design with large white spaces
    * colours: black and white
    * font: system ui (san-serif)
