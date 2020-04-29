@@ -10,7 +10,7 @@ _This online research supports the creation of the concept and design for the Gi
 # 1. User profile of git hosting providers
 ## 1.1 GitHub
 _This is a sample GitHub user page [GitHub user profile of Johannes Stroebele](https://github.com/johannesstroebele91/)_
-![User profile of GitHub](https://devskiller.com/wp-content/uploads/2017/06/github-profile-1024x553.png)
+![image](https://user-images.githubusercontent.com/33202527/80583498-90b34900-8a10-11ea-9fe8-ca5494ea4eca.png)
 * general information in left sidebar: profile picture, name, username, current company, profile picture, status, external website link, organizations the user belongs to
 * navigation in the top bar with tabs: repositories, projects (aka project management), packages, stars, followers, following
 * pinned personal repositories in card boxes (maximum of four)
@@ -23,7 +23,7 @@ _This is a sample GitHub user page [GitHub user profile of Johannes Stroebele](h
 
 ## 1.2. GitLab user profile
 _The profile of the Johannes Stroebele was analyzed for convenience: [GitLab user profile of Johannes Stroebele](https://gitlab.mi.hdm-stuttgart.de/js349)_
-![User profile of GitLab](https://about.gitlab.com/images/11_4/user-profile-redesign.png)
+![image](https://user-images.githubusercontent.com/33202527/80583776-f3a4e000-8a10-11ea-984a-a53214652dcd.png)
 * general information in top header: name, username, profile picture
 * horizontal navigation below the header: repositories, projects (aka project management), packages, stars, followers, following
 * daily contribution for the last year in a chart 
