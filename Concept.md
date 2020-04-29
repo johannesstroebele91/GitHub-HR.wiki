@@ -47,6 +47,10 @@ _Defines how the page hierarchy of an application looks like and how the pages i
 # 3. Wireframe prototype
 _The wireframe is a visual guide that represents this application’s page structure, page interrelations, and basic interactions. A digital wireframe prototype was created with [Figma](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Technology-Stack#8-design-tools), because it is easier to share and test than sketching a wireframe-prototype on paper:_
 
+* people that are in development team are mostly young and innovative
+* therefore, the screens will be developed mobile first
+* The screen resolution 360x640 pixel was chosen, because is used by 18.7% of the world's population [(Worldwide Screen Resolution Stats)](https://gs.statcounter.com/screen-resolution-stats)
+
 [Figma wireframe prototype](https://www.figma.com/file/SN0gqaioZ0ENVOTOb0yQt7/GitHub-User-Dashboard?node-id=0%3A1)
 
 
