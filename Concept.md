@@ -24,7 +24,6 @@ _The follow research was conducted to support the creation of the concept:_
 * [8 interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews)
 * [Online research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research)
 
-
 # 1. User Journey Mapping
 _User journeys are the steps that users take to accomplish their goals. They are helpful for the creation of the information architecture, because they make it easier to identify the different pages and the flow of users. The user journeys were mainly identified based on the [interview results](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews#3-results):_
 1. Verifying the technical qualifications of a GitHub user
@@ -38,17 +37,16 @@ _User journeys are the steps that users take to accomplish their goals. They are
 * examine the presented information: general information, coding languages, contributions frequency, repositories, organizations, social recognition (followers, most stared repositories), self-generated coding score (optional)
 * decide which user has the better technical qualifications
 
-# 2. Information Architecture
-_Defines how the page hierarchy of an application looks like and how the pages interrelate. A well established architecture makes it easier for user to find what they want by appropriately 
-categorizing the pages. 
+# 2. Information architecture
+_Defines how the page hierarchy of an application looks like and how the pages interrelate. A well established architecture makes it easier for user to find what they want by appropriately categorizing the pages. A flow chart was also added to explain the steps a user tasks in more detail. Both graphics were made with [FlowMapp](https://app.flowmapp.com/projects/131766/userflow/84889/)._
 
-# 3. Wireframe mockup
-_The visual guide that represents a page’s structure, as well as its hierarchy and key elements (all other details come later). With a with paper prototype._
-* Pen/pencil and paper
-* Balsamiq
-* Moqups
-* Sketch
-* Figma
+| Information Architecture                                                                                       | User Flows                                                                                                     |
+|----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+|![image](https://user-images.githubusercontent.com/33202527/80576442-79bb2980-8a05-11ea-86b2-29bae40a50a5.png)|![image](https://user-images.githubusercontent.com/33202527/80576362-5c865b00-8a05-11ea-8fb4-4417240711de.png)|
+
+# 3. Wireframe prototype
+_The wireframe is a visual guide that represents this application’s page structure, page interrelations, and basic interactions. A digital wireframe prototype was created with [Figma](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Technology-Stack#8-design-tools), because it is easier to share and test than sketching a wireframe-prototype on paper:_
+https://www.figma.com/file/SN0gqaioZ0ENVOTOb0yQt7/GitHub-User-Dashboard?node-id=0%3A1
 
 # 4. Content
 _Writing text that is easy to understand and satisfies the information need of users. It advantageous to keep search engine optimization (SEO) in mind:_
@@ -65,7 +63,7 @@ show that i do it in figma directly with only view option and combine it with gi
 ](https://blog.prototypr.io/how-to-build-a-component-library-style-guide-with-figma-9064b6c7fe4)
 * [Eggplore UI StyleGuide ](https://dribbble.com/shots/5779721-Eggplore-UI-StyleGuide-Freebie/attachments)
 
-# 6. 
+# 6. Testing
 _Testing and validation phase helps a product team ensure the design concept works as intended. make sure it all works (different browsers). Before starting with the real design._
 * here testing before making final design -> important, so not wrong development
 (not but later maybe W3C Link Checker, SEO Spider)
