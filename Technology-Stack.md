@@ -7,7 +7,9 @@ _This is a collection of the decisions regarding the right technology for this p
 - [4. Free Git hosting providers](#4-free-git-hosting-providers)
 - [5. Data collection possibilites](#5-data-collection-possibilites)
 - [6. Data visualization tools](#6-data-visualization-tools)
-- [7. Optional technology](#7-optional-technology)
+- [7. Page structure visualization tools](#7-page-structure-visualization-tools)
+- [8. Design tools](#8-design-tools)
+- [9. Optional technology](#9-optional-technology)
 
 # 1. Frontend frameworks 
 
@@ -216,7 +218,32 @@ References
 * [8 Best Angular Chart Libraries](https://www.ngdevelop.tech/best-angular-chart-libraries/)
 * [10 best Angular chart libraries](https://www.dunebook.com/angular-chart-library)
 
-# 7. Optional technology
+# 7. Page structure visualization tools
+_Users want to accomplish certain goals with the GitHub User Dashboard in an easy and fast manner. Firstly, the structure and the flow of pages needs to be opimized. For this, it is necessary to understand how users go about reaching their goals. The necessary research was conducted during the [interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews) and the [online research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research). Several tools exist to visualize information architectures and user flows. However, easier tools were only examined due to the high familiarization period of more complex tools like Dyno Mapper orOmniGraffle._ 
+* [FlowMapp](https://app.flowmapp.com/)
+* [Miro](https://miro.com/)
+* [Mural](https://app.mural.co/)
+
+**Reasons for choosing FlowMapp**
+* sample pages for information architectures (e.g. search page, profile page)
+* super easy and fast to create information architectures and user flows
+* free
+
+# 8. Design tools
+_Today, design tools not only enable to create beautiful designs. They, can be also used for creating wireframes and prototypes that can be tested with users. Several examples are:_
+* [Figma](https://www.figma.com/)
+* [Sketch](https://www.sketch.com/)
+* [Invision](https://www.invisionapp.com/)
+* [Framer](https://www.framer.com/)
+* [Moqups](https://app.moqups.com/edit/page/ae8fe8eb0) 
+* [MockFlow](https://mockflow.com/)
+
+**Reasons for choosing Figma**
+* easiest for conducting user tests (collaboration features are great)
+* good usability and templates for wireframing
+* free
+
+# 9. Optional technology
 _This section will be added later and will be based probably on the [ME?N Stack](https://en.wikipedia.org/wiki/MEAN_(solution_stack))_
 * Database: (e.g. MongoDB)
 * Sever framework: (e.g. Express.js)
