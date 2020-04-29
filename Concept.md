@@ -46,7 +46,9 @@ _Defines how the page hierarchy of an application looks like and how the pages i
 
 # 3. Wireframe prototype
 _The wireframe is a visual guide that represents this application’s page structure, page interrelations, and basic interactions. A digital wireframe prototype was created with [Figma](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Technology-Stack#8-design-tools), because it is easier to share and test than sketching a wireframe-prototype on paper:_
-https://www.figma.com/file/SN0gqaioZ0ENVOTOb0yQt7/GitHub-User-Dashboard?node-id=0%3A1
+
+[Figma wireframe prototype](https://www.figma.com/file/SN0gqaioZ0ENVOTOb0yQt7/GitHub-User-Dashboard?node-id=0%3A1)
+
 
 # 4. Content
 _Writing text that is easy to understand and satisfies the information need of users. It advantageous to keep search engine optimization (SEO) in mind:_
