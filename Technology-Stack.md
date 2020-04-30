@@ -210,7 +210,7 @@ functionalities
 7. [d3.js](https://medium.com/ag-grid/data-visualisation-for-enterprise-with-angular-and-d3-54165a2778a6)
 ***
 **Reason for choosing ngx-charts**
-* uses uses d3 for the excellent math functions, scales, axis and shape generators, etc
+* uses d3 for the excellent math functions, scales, axis and shape generators, etc
 * uses Angular to render and animate the SVG elements with all of its binding and speed goodness
 * allows to customize the styling using CSS
 ***
