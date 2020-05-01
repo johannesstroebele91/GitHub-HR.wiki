@@ -2,11 +2,10 @@ _The concept, which should provide the basis for the design and the development,
 
 **Table of Contents**
 - [1. User Journey Mapping](#1-user-journey-mapping)
-- [2. Information Architecture](#2-information-architecture)
-- [3. Wireframe mockup](#3-wireframe-mockup)
-- [4. Content](#4-content)
-- [5. Style Guide](#5-style-guide)
-- [6. Testing](#6-testing)
+- [2. Information architecture](#2-information-architecture)
+- [3. Style Guide](#3-style-guide)
+- [4. Design prototype](#4-design-prototype)
+- [5. Testing](#5-testing)
 
 # Supporting material
 **Concept-Creation-Process**
@@ -44,21 +43,7 @@ _Defines how the page hierarchy of an application looks like and how the pages i
 |----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
 |![image](https://user-images.githubusercontent.com/33202527/80576442-79bb2980-8a05-11ea-86b2-29bae40a50a5.png)|![image](https://user-images.githubusercontent.com/33202527/80576362-5c865b00-8a05-11ea-8fb4-4417240711de.png)|
 
-# 3. Wireframe prototype
-_The wireframe is a visual guide that represents this application’s page structure, page interrelations, and basic interactions. A digital wireframe prototype was created with [Figma](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Technology-Stack#8-design-tools), because it is easier to share and test than sketching a wireframe-prototype on paper:_
-
-* people that are in development team are mostly young and innovative
-* therefore, the screens will be developed mobile first
-* The screen resolution 360x640 pixel was chosen, because is used by 18.7% of the world's population [(Worldwide Screen Resolution Stats)](https://gs.statcounter.com/screen-resolution-stats)
-
-[Figma wireframe prototype](https://www.figma.com/file/SN0gqaioZ0ENVOTOb0yQt7/GitHub-User-Dashboard?node-id=0%3A1)
-
-
-# 4. Content
-_Writing text that is easy to understand and satisfies the information need of users. It advantageous to keep search engine optimization (SEO) in mind:_
-* data visualizations? (chart, pie, ...)
-
-# 5. Style Guide
+# 3. Style Guide
 _ visual style style tiles, moodboards, and element collages_
 colour choices, and logos, styles, layout, typography, colours, fonts, components, Web accessibility
 show that i do it in figma directly with only view option and combine it with github dashboard artboard https://www.figma.com/file/CE6i7PBbMBDvRaYHMdJwQ1/GitHub-User-Dashboard
@@ -69,7 +54,19 @@ show that i do it in figma directly with only view option and combine it with gi
 ](https://blog.prototypr.io/how-to-build-a-component-library-style-guide-with-figma-9064b6c7fe4)
 * [Eggplore UI StyleGuide ](https://dribbble.com/shots/5779721-Eggplore-UI-StyleGuide-Freebie/attachments)
 
-# 6. Testing
+# 4. Design prototype
+_The wireframe is a visual guide that represents this application’s page structure, page interrelations, and basic interactions. A digital wireframe prototype was created with [Figma](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Technology-Stack#8-design-tools), because it is easier to share and test than sketching a wireframe-prototype on paper:_
+
+* people that are in development team are mostly young and innovative
+* therefore, the screens will be developed mobile first
+* The screen resolution 360x640 pixel was chosen, because is used by 18.7% of the world's population [(Worldwide Screen Resolution Stats)](https://gs.statcounter.com/screen-resolution-stats)
+
+_Writing text that is easy to understand and satisfies the information need of users. It advantageous to keep search engine optimization (SEO) in mind:_
+* data visualizations? (chart, pie, ...)
+
+[Figma wireframe prototype](https://www.figma.com/file/SN0gqaioZ0ENVOTOb0yQt7/GitHub-User-Dashboard?node-id=0%3A1)
+
+# 5. Testing
 _Testing and validation phase helps a product team ensure the design concept works as intended. make sure it all works (different browsers). Before starting with the real design._
 * here testing before making final design -> important, so not wrong development
 (not but later maybe W3C Link Checker, SEO Spider)
