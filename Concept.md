@@ -4,6 +4,7 @@ _The concept, which should provide the basis for the design and the development,
 - [1. User Journey Mapping](#1-user-journey-mapping)
 - [2. Information architecture](#2-information-architecture)
 - [3. Style Guide](#3-style-guide)
+- [4. Logo](#4-logo)
 
 # Supporting material
 **Concept-Creation-Process**
@@ -55,3 +56,19 @@ _This guide explains the set standards for the formatting, writing, and design o
 * [How to build a component library / style guide with Figma
 ](https://blog.prototypr.io/how-to-build-a-component-library-style-guide-with-figma-9064b6c7fe4)
 * [Eggplore UI StyleGuide ](https://dribbble.com/shots/5779721-Eggplore-UI-StyleGuide-Freebie/attachments)
+
+# 4. Logo
+_The picture and word marks were created as follows:_
+
+## 4.1. Word mark
+_The name _GitHub HR_ was chosen to explain the functionality of this application in a short and easy to understand manner. Words like screening, personnel, GitHub, HR, jobs, users, profile, were used to create this word mark. The color blue reflects the accent color of GitHub._
+
+![image](https://user-images.githubusercontent.com/33202527/80829290-243e7280-8be7-11ea-8e55-b3708c44203e.png)
+
+## 4.2. Picture mark
+_The vertically-striving shape symbolizes the pursuit of searching for the right job applicant. The text GHR stands for **G**it**H**ub **HR**, whereby the second **H** was skipped._ 
+![image](https://user-images.githubusercontent.com/33202527/80829262-17ba1a00-8be7-11ea-95fe-92c92c4643ff.png)
+
+## 4.2. Combination
+_The logo combines the picture- and word mark as follows:_
+![image](https://user-images.githubusercontent.com/33202527/80829327-33252500-8be7-11ea-9cbd-c6362b833c54.png)
