@@ -1,6 +1,6 @@
 _The design was created with [Figma](https://www.figma.com/) based on the [Concept](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Concept/). It presents a template for the later implementation. This visual guide includes the page structure, visual design, and basic interactions via a prototype. Due to the limited time for this project, sketching a paper prototype and creating wireframes were skipped._
 
-[Figma GitHub User Dashboard|(https://www.figma.com/file/CE6i7PBbMBDvRaYHMdJwQ1/GitHub-User-Dashboard)
+[Figma GitHub User Dashboard](https://www.figma.com/file/CE6i7PBbMBDvRaYHMdJwQ1/GitHub-User-Dashboard)
 
 # 1. Screen size
 * people that are in development team are mostly young and innovative
