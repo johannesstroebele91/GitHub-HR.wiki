@@ -5,6 +5,7 @@ _The concept, which should provide the basis for the design and the development,
 - [2. Information architecture](#2-information-architecture)
 - [3. Style Guide](#3-style-guide)
 - [4. Logo](#4-logo)
+- [5. Screen size](#5-screen-size)
 
 # Supporting material
 **Concept-Creation-Process**
@@ -72,3 +73,8 @@ _The vertically-striving shape symbolizes the pursuit of searching for the right
 ## 4.2. Combination
 _The logo combines the picture- and word mark as follows:_
 ![image](https://user-images.githubusercontent.com/33202527/80829327-33252500-8be7-11ea-9cbd-c6362b833c54.png)
+
+# 5. Screen size
+* people that are in development team are mostly young and innovative
+* therefore, the screens will be developed mobile first
+* The screen resolution 360x640 pixel was chosen, because is used by 18.7% of the world's population [(Worldwide Screen Resolution Stats)](https://gs.statcounter.com/screen-resolution-stats)
