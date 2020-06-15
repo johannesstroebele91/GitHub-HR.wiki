@@ -1,12 +1,10 @@
 _This page is concerned with the explaining the goals for this project_
 
 **Table of contents**
-- [1. Scientific relevance](#1-scientific-relevance)
-- [2. Project relevance](#2-project-relevance)
-- [3. Solution approach](#3-solution-approach)
-- [4. Target Group](#4-target-group)
-- [5. User Needs](#5-user-needs)
-- [6. Persona](#6-persona)
+- [1. Supporting material](#1-supporting-material)
+- [2. Scientific relevance](#2-scientific-relevance)
+- [3. Project relevance](#3-project-relevance)
+- [4. Project Goal](#4-project-goal)
 
 # 1. Supporting material
 _To define a good project goal, a comprehensive research was necessary_
@@ -34,3 +32,10 @@ _The scientific user challenges mentioned before are studied based on the follow
 * verifying the technical qualifications of software development job applicants based on their GitHub portfolio, [validated by the interviews with business professionals](https://github.com/johannesstroebele91/GitHubUser-Dashboard/wiki/Interviews)
    * they struggle to examine the vast amount of data on GitHub user profiles in efficiently and effectively (e.g. bytes of code written in a language in descending order) 
    * it is difficult to compare the profiles side-by-side (they need to open up profiles in separate windows
+
+## 4. Project Goal
+_Create an web dashboard for companies that:_
+* enables user to understand the technical qualifications of GitHub users
+* use methods like data visualization to make complex data more easy to understand (choose the right method for the right context)
+* leverage all information on the profile that is relevant for the technical screening process
+* provide a side by side comparison of GitHub user profiles
