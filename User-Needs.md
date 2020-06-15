@@ -1,4 +1,4 @@
-** Table of Contents**
+**Table of Contents**
 - [1. Target Group](#1-target-group)
   * [1.1. Development team](#11-development-team)
   * [1.2. Human resources](#12-human-resources)
