@@ -43,6 +43,7 @@ _This is a collection of the decisions regarding the right technology for this p
 
 # 2. UI component libraries
 * [Angular Material](https://material.angular.io/)
+* [MDBootstrap](https://mdbootstrap.com/docs/angular/)
 * [NGX Bootstrap](https://valor-software.com/ngx-bootstrap/#/)
 * [NG Bootstrap (replacing Angular UI Bootstrap)](https://ng-bootstrap.github.io/#/home)
 * [Vaadin Components](https://vaadin.com/learn/tutorials/using-web-components-in-angular)
@@ -52,6 +53,7 @@ _This is a collection of the decisions regarding the right technology for this p
 ***
 **Resources**
 
+* [Comparing bootstrap vs. material-ui vs. material2 vs. ngx-bootstrap vs. primeng](https://npmcompare.com/compare/bootstrap,material-ui,material2,ngx-bootstrap,primeng)
 * [11 Angular Component Libraries You Should Know In 2019](https://blog.bitsrc.io/11-angular-component-libraries-you-should-know-in-2018-e9f9c9d544ff)
 * [Top Angular Component Libraries to Try in 2020](https://aglowiditsolutions.com/blog/top-angular-component-libraries/)
 ***
@@ -61,6 +63,7 @@ _This is a collection of the decisions regarding the right technology for this p
 * Angular Flex Layout makes building layouts easy, which Angular Material lacks
 * ag-Grid could be used for easily creating responsive tables 
 * The other components libraries should be explored more deeply, but this is skipped here due to lack of time
+* NGFX Boostrap has more components and better support than NG Boostrap as stated [here](https://stackoverflow.com/questions/47108713/i-am-confused-between-ngx-bootstrap-and-ng-bootstrap-ng-bootstrap)
 
 # 3. Version control systems
 | Name          | Distributed-VCS                                                                                                                                                                                                                                                                                                                             | Centralized-VCS                                                                                                                   |
