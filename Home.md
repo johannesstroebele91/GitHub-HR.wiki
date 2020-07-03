@@ -7,3 +7,4 @@ _This wiki consists of the research, concept, and design this GitHub web dashboa
 6. [Concept](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Concept)
 7. [Design](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Design)
 8. [Technology Stack](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Technology-Stack)
+9. [Development Instructions](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/9.-Development-Instructions)
