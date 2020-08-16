@@ -52,11 +52,11 @@ _Optional: not the focus of this project_
 * tests implemented: e.g. unit tests (1 interview mentions)
 
 ## 2.2. Social Influence
-* comparison of two or three job applicants: bytes written, coding languages, repositories, stars,  (6 interview mentions)
 * display social recognition: e.g. collaborations via organizations or repositories, followers for the user and the repositories) (4 interview mentions)
 * comparison via score point system like on [DxOMark](https://www.dxomark.com/) (the opinion of one interviewee was they find a score system for job applicants not socially acceptable (4 interview mentions)
 * most stared repositories (1 interview mentions)
 * organizations: name, languages used in commits to organization, amount of contributions (1 interview mentions)
+* optional: comparison of two or three job applicants: bytes written, coding languages, repositories, stars,  (6 interview mentions)
 
 ## 2.3. Competence
 * data visualizations to make complex data easier to understand: e.g. diagrams, screenshots (4 interview mentions)
