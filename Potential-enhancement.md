@@ -10,12 +10,12 @@ There are several next steps and potential improvements that could be made to th
 ## 1.1. Login Page
 * Implement user registration and login (https://jasonwatmore.com/post/2019/06/10/angular-8-user-registration-and-login-example-tutorial)
 * Implement social login via GitHub, ...
-* Add "renember me" feature so user can login faster after leaving the website
+* Add "remember me" feature so user can login faster after leaving the website
 * Implement forgot password to give users the possibility to restore their passwords
 
 ## 1.2. Search Page
-* Implement disply of "real" last searches of the user
 * Add feature to compare one GitHub user with others (e. g. with charts and tables)
+* Implement display of "real" last searches of the user
 * Improve the styling and reponsiveness
 * Create more and better visualizations to give even deeper insights using ng2-charts
 * Use optimal data visualization methods for each context (e. g. line charts for timely coding progress of the user) 
