@@ -5,7 +5,7 @@ _The concept, which should provide the basis for the design and the development,
 - [2. Information architecture](#2-information-architecture)
 - [3. Style Guide](#3-style-guide)
 - [4. Logo](#4-logo)
-- [5. Screen size](#5-screen-size)
+- [5. Layout](#5-layout)
 
 # Supporting material
 _The concept was created based on the [Project goals](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Goals/), the [8 interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews), and the extensive [online research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research). A 6 steps Concept Creation Process was used to create a optimal concept. A more detailed explanation of the process can be found in the online resources below:_
@@ -55,7 +55,7 @@ _The name _GitHub HR_ was chosen to explain the functionality of this applicatio
 
 <img width="148" alt="logo-desktop" src="https://user-images.githubusercontent.com/33202527/90343460-cf492f80-e010-11ea-85f6-db9db2a9a5d0.png">
 
-# 5. Screen size
+# 5. Layout
 * people that are in development team are mostly young and innovative
-* therefore, the screens will be developed mobile first
-* The screen resolution 360x640 pixel was chosen, because is used by 18.7% of the world's population [(Worldwide Screen Resolution Stats)](https://gs.statcounter.com/screen-resolution-stats)
+* therefore, the screens will be developed mobile first (resolution of 360x640 pixel, because is used by 18.7% of the world's population [(Worldwide Screen Resolution Stats)](https://gs.statcounter.com/screen-resolution-stats))
+* however, the web application will be designed responsively 
