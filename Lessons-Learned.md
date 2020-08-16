@@ -19,7 +19,7 @@ Time is always a key factor. At first, the project was more focused on frontend.
 * Also, the design mockup should have been made with an more low fidelity tool such as Balsamiq (much time spent on picture perfect design, which could have been done directly while coding)
 
 # 3. Frontend
-* Services for making HTTP requests to the GitHub API was most interesing to learn (quite challenging due to relatively new to the project creator)
+* Implementing services for making HTTP requests to the GitHub API was most interesing to learn (quite challenging due to relatively new to the project creator)
 * Understanding better REST APIs (GitHub REST API v3)
 * Directives: components, structural directives, attribute directives
 * TypeScript (e.g. classes, interfaces): learning how to use them properly combined with json objects from the API get requests
