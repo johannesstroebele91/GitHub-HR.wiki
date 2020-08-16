@@ -24,8 +24,10 @@ There are several next steps and potential improvements that could be made to th
 * Request more than 100 repos per user (standard limit is set to 100)
 * Implement GitHub API requests via GraphQL to reach request limit slower (very much necessary for requesting more than 100 repos)
 * Replace normal search form with FormBuilder (https://coryrylan.com/blog/angular-form-builder-and-validation-management)
+* Use RxJS for dealing with more than one event or asynchronous computation see [RxJS library](https://angular.io/guide/rx-library)
 
 # 2. Backend
 * Completely hide the client id and client secret in production ("/env" endpoint can be exposed)
 * Create reverse proxy for faster and smoother flow of traffic between clients and servers (e.g. https://unit.nginx.org/howto/express/)
 * Setup database for registered users and connect it to the application
+* Implement testing with e. g. [Karma and Jasmine](https://angular.io/guide/testing)
