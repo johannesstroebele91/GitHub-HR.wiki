@@ -8,20 +8,12 @@ _The concept, which should provide the basis for the design and the development,
 - [5. Screen size](#5-screen-size)
 
 # Supporting material
-**Concept-Creation-Process**
+_The concept was created based on the [Project goals](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Goals/), the [8 interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews), and the extensive [online research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research). A 6 steps Concept Creation Process was used to create a optimal concept. A more detailed explanation of the process can be found in the online resources below:_
 
-_A 6-steps-process was established to create a good concept. This was done using the following references:_
 * [7 simple steps to the web design process](https://webflow.com/blog/the-web-design-process-in-7-simple-steps)
 * [Comprehensive Guide To Product Design
  ](https://www.smashingmagazine.com/2018/01/comprehensive-guide-product-design/)
 * [7 Phases of Web Design Process](https://www.digitaldoughnut.com/articles/2016/october/7-phases-of-web-design-process)
-
-**Research**
-
-_The follow research was conducted to support the creation of the concept:_
-* [Project goals](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Goals/)
-* [8 interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews)
-* [Online research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research)
 
 # 1. User Journey Mapping
 _User journeys are the steps that users take to accomplish their goals. They are helpful for the creation of the information architecture, because they make it easier to identify the different pages and the flow of users. The user journeys were mainly identified based on the [interview results](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews#3-results):_
@@ -59,20 +51,9 @@ _This guide explains the set standards for the formatting, writing, and design o
 * [Eggplore UI StyleGuide ](https://dribbble.com/shots/5779721-Eggplore-UI-StyleGuide-Freebie/attachments)
 
 # 4. Logo
-_The picture and word marks were created as follows:_
-
-## 4.1. Word mark
 _The name _GitHub HR_ was chosen to explain the functionality of this application in a short and easy to understand manner. Words like screening, personnel, GitHub, HR, jobs, users, profile, were used to create this word mark. The color blue reflects the accent color of GitHub._
 
-![image](https://user-images.githubusercontent.com/33202527/80829290-243e7280-8be7-11ea-8e55-b3708c44203e.png)
-
-## 4.2. Picture mark
-_The vertically-striving shape symbolizes the pursuit of searching for the right job applicant. The text GHR stands for **G**it**H**ub **HR**, whereby the second **H** was skipped._ 
-![image](https://user-images.githubusercontent.com/33202527/80829262-17ba1a00-8be7-11ea-95fe-92c92c4643ff.png)
-
-## 4.2. Combination
-_The logo combines the picture- and word mark as follows:_
-![image](https://user-images.githubusercontent.com/33202527/80829327-33252500-8be7-11ea-9cbd-c6362b833c54.png)
+<img width="148" alt="logo-desktop" src="https://user-images.githubusercontent.com/33202527/90343460-cf492f80-e010-11ea-85f6-db9db2a9a5d0.png">
 
 # 5. Screen size
 * people that are in development team are mostly young and innovative
