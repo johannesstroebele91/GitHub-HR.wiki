@@ -1,9 +1,9 @@
 **Overview of the Wiki**
 
 1. [Home](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki)
-2. [Project Goals](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/Project-Goal)
+2. [Online Reseach](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research)
 3. [Interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews)
-4. [Online Reseach](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research)
+4. [Project Goals](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/Project-Goal)
 5. [User Needs](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/User-Needs)
 6. [Concept](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Concept)
 7. [Design Mockup](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/Design-Mockup)
