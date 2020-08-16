@@ -4,9 +4,7 @@
 - [3. Results](#3-results)
 
 # 1. Objectives
-* Understanding more deeply the different use cases for the GitHub user profile (e.g. how the screening process via the GitHub user profile works today)
-* Finding out improvement possibilities for the GitHub user profile
-* Identification of target groups
+The objective of the interviews was to understand the user needs more deeply. Therefore, different use cases for the GitHub user profile were examined. For example, how the screening process via the GitHub user profile works today. Further, complete new improvement possibilities were searched. Lastly, the target group was identified.
 
 # 2. Interviews
 In total eight interviews were conducted during 3 weeks. The results are shown below
