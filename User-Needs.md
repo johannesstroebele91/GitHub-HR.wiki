@@ -24,7 +24,7 @@ _The [eight interviews](https://github.com/johannesstroebele91/GitHubUser-Dashbo
 * preselect the job applicants for the development team
 * screen many applicants
 * need to be summarized and abstractly visualized user information
-* can only in a limited way verify the technical knowledge of the user via the GitHub profile
+* can only, in a limited way, verify the technical knowledge of the user via the GitHub profile
 
 ## 1.3. GitHub users
 * are only a sub-target group
