@@ -17,11 +17,11 @@ The code for this web application was developed, versioned, and managed using Gi
 compiled into fewer files to dist/ directory
   * components: e. g. login and search
   * assets: e.g. logo, avatar picture
-  * environemnts: environment for production
+  * environments: environment for production
   * models: interfaces for the user, repository, and login-credentials
   * services: for making GitHub REST API calls 
 and exams (hide and show certain elements)
-  * pages: includes all of the application HTML pages
+  * pages: includes all the application HTML pages
   * stylesheets: styling of the application
   * main.ts: bootstraps the application (it loads everything and controls the startup of the application)
   * index.thml: starting point of the application
@@ -43,7 +43,7 @@ The final web application design looks different than the design mockup due to f
 
 * User can log into the page by inserting their credentials and clicking on sign in (a function checks the inserted credentials for correctness)
 * Currently, only the user (email: test@gmail.com, password: password) exists for testing purposes
-* Serveral features for a better user experience (registration, remember me, social login, forgot password) were only mocked due to being out of time scope
+* Several features for a better user experience (registration, remember me, social login, forgot password) were only mocked due to being out of time scope
 
 ## 2.2 User Search Page
 ![image](https://user-images.githubusercontent.com/33202527/90344508-bd6c8a00-e01a-11ea-8aec-43cf4e359f88.png)
@@ -72,7 +72,7 @@ The final web application design looks different than the design mockup due to f
 ### 2.2.3 Analysis Tab
 ![image](https://user-images.githubusercontent.com/33202527/90344400-b5601a80-e019-11ea-8eb4-3adf08698ece.png)
 * Shows the following charts for giving a better insight into the overall skills of the GitHub user
-* ng2-charts was used for creating the reponsive pie charts
+* ng2-charts was used for creating the responsive pie charts
 * The charts show the following information:
    * Most used languages per repository
    * Most stared repositories
@@ -93,7 +93,7 @@ The port was set via "app.listen". "process.env.PORT || 8080" was used so either
 # 4. Deployment
 Heroku is used for the deployment of the Node.js application, as stated in the wiki before. First, the Heroku app needed to be connected with GitHub repository. This enables Heroku to automatically build and release if new changes are pushed to the GitHub master branch. Second, the application was deployed on the Linux containers of Heroku. Lastly, the web application will be accessible via the Internet, if the build was successful.
 
-Apart from that, the environment-specific configuration variables were set directly in Heroku for hiding the client id and client secret. The GitHub requests function also without the client id and client secret. However, people who clone the repository are strongly adviced to apply for their own autentification keys and insert them into the "users.service.ts" (comments were inserted for easier adjustments).
+Apart from that, the environment-specific configuration variables were set directly in Heroku for hiding the client id and client secret. The GitHub requests function also without the client id and client secret. However, people who clone the repository are strongly adviced to apply for their own authentication keys and insert them into the "users.service.ts" (comments were inserted for easier adjustments).
 
 **Resources:**
 
