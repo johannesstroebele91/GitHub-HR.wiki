@@ -9,7 +9,9 @@ An overview of the GitHub HR web application is given. The website can can be vi
 - [4. Deployment](#4-deployment)
 
 # 1. General
-The code for this web application was developed, versioned, and managed using Git. A GitHub repository was used for storing the application code online. This is a quick overview of the files:
+The code for this web application was developed, versioned, and managed using Git. A GitHub repository was used for storing the application code online. The development server can run using `ng serve` and navigating to `http://localhost:4040/`. The app will automatically reload if you change any of the source files. 
+
+**This is a quick overview of the files:**
 
 * dist: the compiled code/libraries meant for production
 * node_modules: libraries and dependencies for packages, used by Node package manager
@@ -36,7 +38,7 @@ dependency management with Node package manager
 such as the HTTP server, proxying API requests, routing, and serving of static files
 
 # 2. Frontend
-The final web application design looks different than the design mockup due to features being out of time scope, coding limitations, and improvements that were made on the go. 
+The web application was developed based on the Angular framework. Libaries such as MDBootstrap and ng2-charts were used for several features. The final design looks different than the design mockup due to features being out of time scope, coding limitations, and improvements that were made on the go. 
 
 ## 2.1. Login Page
 ![image](https://user-images.githubusercontent.com/33202527/90344418-daed2400-e019-11ea-9eab-83d6c4fe26bd.png)
@@ -82,15 +84,19 @@ The final web application design looks different than the design mockup due to f
 # 3. Backend 
 The Express backend was configured using the server.js file. The necessary “requires” were added. For example, the “require express” imports the Express framework. The “require path” is a core Node module for working with and handling paths of the application.
 
-Afterwards, dotenv was used to load API keys into environmental variables. This enables to hide the client id and client secret for the GitHub API requests by setting them in Heroku and not directly in the repository.
+Afterwards, dotenv was used to load API keys into the environmental variables via a get request to the "/env" endpoint. This enables to hide the client id and client secret for the GitHub API requests. The environmental variables were set in Heroku and therefore did not need to be uploaded to the repository.
 
-Then, a proxy was used for rewriting the path for GitHub API. For example, "localhost:8080/githubapi/users/octocat" becomes "https://api.github.com/users/octocat". In the service users.service.ts, the endpoint defined was then used for making the requests to the GitHub API. 
+Then, a proxy was used for rewriting the path for GitHub API. For example, "localhost:8080/githubapi/users/octocat" becomes "https://api.github.com/users/octocat". In the service users.service.ts, the endpoint was used for requesting the user, repository, and coding languages per repository from the GitHub API.  The enpoint for this request is "/githubapi/".
 
 The “app.use” tells the app to use the provided parameters. These can be a function or a path and a function. "express.static('./dist/githubuser-dashboard')" tells the server to serve the static files in the dist directory after building the project.
 
 The port was set via "app.listen". "process.env.PORT || 8080" was used so either Heroku can set the port or the port 8080 is used if the backend is started via "node server.js". The Angular application can be serverd without the backend using the standard command "ng serve". 
 
 # 4. Deployment
+The Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+* Production: after building the project, the Express application can be started via `node server.js`
+* Deployment: automatically via the Heroku continuous integration
+
 Heroku is used for the deployment of the Node.js application, as stated in the wiki before. First, the Heroku app needed to be connected with GitHub repository. This enables Heroku to automatically build and release if new changes are pushed to the GitHub master branch. Second, the application was deployed on the Linux containers of Heroku. Lastly, the web application will be accessible via the Internet, if the build was successful.
 
 Apart from that, the environment-specific configuration variables were set directly in Heroku for hiding the client id and client secret. The GitHub requests function also without the client id and client secret. However, people who clone the repository are strongly adviced to apply for their own authentication keys and insert them into the "users.service.ts" (comments were inserted for easier adjustments).
