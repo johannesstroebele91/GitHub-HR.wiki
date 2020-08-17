@@ -32,3 +32,8 @@ Time is always a key factor. At first, the project was more focused on frontend.
 * Hiding API keys by injecting them directly via Heroku configuration variables
 * The Heroku deployment solution was much easier than the Netilfy solution, which was unexpected (tried Netlify before)
 * One issue with Heroku is that it needs to load a little after each new access
+
+# 5. Professor Feedback
+* subscribing is mostly not necessary: only to sometimes for components, but pretty much never for Observables inside services (https://medium.com/angular-in-depth/when-to-subscribe-a83332ae053)
+* add ticket number to commits if working alone on a project
+* let users set their own client it and secret using an input field
