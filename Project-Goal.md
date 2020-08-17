@@ -21,9 +21,9 @@ Resources:
 * [What Does Big Data Look Like? Visualization Is Key for Humans](https://www.wired.com/insights/2014/01/big-data-look-like-visualization-key-humans/)
 * [Visual Vocabulary](https://github.com/ft-interactive/chart-doctor/blob/master/visual-vocabulary/Visual-vocabulary.pdf)
 
-## 2.2. Users need always the lasted information
+## 2.2. Users always need the lasted information
 - Challenge: it is also problematic, that data changes every second, which can lead to major issues
-- Solution: the data needs to be dynamically updated to remain meaningful, which is possible via realtime API requests
+- Solution: the data needs to be dynamically updated to remain meaningful, which is possible via real time API requests
 
 Resource: [What Does Big Data Look Like? Visualization Is Key for Humans](https://www.wired.com/insights/2014/01/big-data-look-like-visualization-key-humans/)
 
@@ -34,8 +34,8 @@ _The scientific user challenges mentioned before are studied based on the follow
    * it is difficult to compare the profiles side-by-side (they need to open up profiles in separate windows
 
 ## 4. Project Goal
-_Create an web dashboard for companies that:_
+_Create a web dashboard for companies that:_
 * enables user to understand the technical qualifications of GitHub users
-* use methods like data visualization to make complex data more easy to understand (choose the right method for the right context)
+* use methods like data visualization to make complex data easier to understand (choose the right method for the right context)
 * leverage all information on the profile that is relevant for the technical screening process
 * optional: provide a side by side comparison of GitHub user profiles (due to limited scope of the university project)
