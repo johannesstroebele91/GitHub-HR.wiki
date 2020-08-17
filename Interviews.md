@@ -18,7 +18,7 @@ Software development intern
 - wants the number of lines written in the respective coding languages
 - wants skills not only for coding but more general like on [LinkdIn](https://www.linkedin.com/)
 - wants certificates that were achieved by coding like on [Pluralsight](https://www.pluralsight.com/)
-- wants reputation for helping other people like on [Stack Overflow](https://stackoverflow.com/) (e.g. users can vote repositories up and down -> show favourites of the community)
+- wants reputation for helping other people like on [Stack Overflow](https://stackoverflow.com/) (e.g. users can vote repositories up and down -> show favorites of the community)
 - thinks that there are three target groups mainly
    - human resources searches GitHub users that likely are a fit for the respective development team
    - development team searches GitHub users that are highly skilled in software development (e.g. coding languages) they need
@@ -59,7 +59,7 @@ Johannes Ströbele
 ***
 Name, user id, picture, score of the qualifications, certificates, material card design for each single repo, job and university experience (where is the job applicant), link to LinkedIn
 ***
-* Which technologies does the applicant know (with diagrams like pie chart)?
+* Which technologies do the applicant know (with diagrams like pie chart)?
 * How does the source code of the project look in detail? Structure?
 * How does the person collab? Does she or he collab?
 * Is and how is the version control system used?
@@ -77,7 +77,7 @@ Presentation of the skills of the applicant like on LinkedIn.
 Job experience, last degree, additional qualifications if important for the job, focus areas should be shown (e.g. java)
 ***
 * Which projects, which technologies, how big?
-* Which role does the person has?
+* Which role does the person have?
 * What did she or he really do? Or only team members?
 * What is the focus?
 
@@ -141,18 +141,18 @@ Especially the contributions graph makes it easy to see how active somebody code
 ***
 Would like to see also previous work experience (doesn't want to go on LinkedIn for that), show which projects were created during being on the job, ability to compare multiple job candidates, overview how much of which languages the candidate coded (year would be great), activity is important -> more 2 years a go or now?
 ***
-Would like to see the stars for each repository (most liked repositories), more data visualizations, CV would be great, followers and following, more social interactions like starring a project the, the user information should be like in LinkedIn, navigation not with tabs but a sidebar, wants more visualized data about the repositories in the overview (e.g. screenshots)
+Would like to see the stars for each repository (most liked repositories), more data visualizations, CV would be great, followers and following, more social interactions like starring a project the user information should be like on LinkedIn, navigation not with tabs but a sidebar, wants more visualized data about the repositories in the overview (e.g. screenshots)
 ***
 Overview of qualifications is not there -> a scale would be great
-repos -> how many repos? why did somebody build a project? Would like to see the stars for each repository (most liked repositories), a picture for each repo optional
+repos -> how many repos? Why did somebody build a project? Would like to see the stars for each repository (most liked repositories), a picture for each repo optional
 more data visualizations, CV would be great, followers and following
 most important social count, more social interactions like starring a project the, the user information should be like in LinkedIn, navigation not with tabs but a sidebar, ""pinned"" should be named to pinned repos, not really intuitive for non-techies
 ***Wants to see clearly how much coding experience he or she has?  
 Full Stack Developer, Web Developer, Frontend Developer, Backend Developer"
 ***
-Repositories are enough, activity of contributions are maybe an overkill, i want a contributions overview for each project! really important for the project I'm interested in,   
+Repositories are enough, activity of contributions are maybe an overkill, i want a contributions' overview for each project! really important for the project I'm interested in,   
 ***
-Show organisations in more details -> name of orga, contributions to orga, languages of commits, star graph (commits, pull requests, releases), different position of organizations!, show the first organizations as material cards with coding languages (which is shown already in the tooltip that pops up)
+Show organisations in more details -> name of orga, contributions to orga, languages of commits, star graph (commits, pull requests, releases), different position of organizations, show the first organization as material cards with coding languages (which is shown already in the tooltip that pops up)
 Comparison of applicants: Would need to open up multiple tabs -> would be cool to compare them side by side via drag and drop;
 contribution graph or just the number of commits of the last months, picture, name, coding languages with numbers, repos
 would be great to be able to filter certain coding languages, also via time (last year)
@@ -247,7 +247,7 @@ _Sorting each interview feedback into the objectives categories based on the num
 1. Activity of the user during the last couple of months (e.g. does the user only code right before the job application or also before?) (6)
 2. Overview of coding languages across all GitHub repositories and organizations with their respective number of bytes written -> show their focus coding languages (not only per repository) (visualization with a pie chart) (6)
 3. Display of the social recognition (e.g. amount of collaboration, amount of of followers for the user and the repositories) (4)
-4. Comparing the user with other users (e.g. based on coding languages, score point system that allows for direct comparison, like on idealo or Amazon)(some say that comparison is not that important and they don't want to use a tool that compares users by e.g. bytes of a certain coding language) (3)
+4. Comparing the user with other users (e.g. based on coding languages, score point system that allows for direct comparison, like on idealo or Amazon)(some say that comparison is not that important, and they don't want to use a tool that compares users by e.g. bytes of a certain coding language) (3)
 5. Showing a rating for the code quality (e.g. based on a linter analysis or other methods) (1)
 6. Searching for coding languages across all repositories (1)  
 7. External information needed: Filter for a certain job position based on coding languages (backend, frontend, ...) (1)
@@ -269,5 +269,5 @@ _Sorting each interview feedback into the objectives categories based on the num
 6. Show the organizations as material cards with coding languages (similar as the tooltip that pops up on the current site) (1)
 ### Target Groups
 1. Respective development team the job applicant wants to work for: decide between the preselected job applicants from the human resources team and are the only ones that can verify the technical knowledge via the GitHub user data
-2. Human resources: preselect the job applicants for the development team (need to screen many applicants which is why visualzing the GitHub user data in an non-technical way is important to them)
+2. Human resources: preselect the job applicants for the development team (need to screen many applicants which is why visualizing the GitHub user data in an non-technical way is important to them)
 3. GitHub users: search for other users to work with and try to present their technical qualifications in a positive and clear way
