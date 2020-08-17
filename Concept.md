@@ -29,7 +29,7 @@ _User journeys are the steps that users take to accomplish their goals. They are
 * decide which user has the better technical qualifications
 
 # 2. Information architecture
-_Defines how the page hierarchy of an application looks like and how the pages interrelate. A well established architecture makes it easier for user to find what they want by appropriately categorizing the pages. A flow chart was also added to explain the steps a user tasks in more detail. Both graphics were made with [FlowMapp](https://app.flowmapp.com/projects/131766/userflow/84889/)._
+_Defines how the page hierarchy of an application looks like and how the pages interrelate. A well-established architecture makes it easier for user to find what they want by appropriately categorizing the pages. A flow chart was also added to explain the steps a user tasks in more detail. Both graphics were made with [FlowMapp](https://app.flowmapp.com/projects/131766/userflow/84889/)._
 
 | Information Architecture                                                                                       | User Flows                                                                                                     |
 |----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
