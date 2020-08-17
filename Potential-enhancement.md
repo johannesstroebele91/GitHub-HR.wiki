@@ -16,7 +16,7 @@ There are several next steps and potential improvements that could be made to th
 ## 1.2. Search Page
 * Add feature to compare one GitHub user with others (e. g. with charts and tables)
 * Implement display of "real" last searches of the user
-* Improve the styling and reponsiveness
+* Improve the styling and responsiveness
 * Create more and better visualizations to give even deeper insights using ng2-charts
 * Use optimal data visualization methods for each context (e. g. line charts for timely coding progress of the user) 
 * Show coding activity of user 
