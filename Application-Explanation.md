@@ -9,7 +9,7 @@ An overview of the GitHub HR web application is given. The website can can be vi
 - [4. Deployment](#4-deployment)
 
 # 1. General
-The code for this web application was developed, versioned, and managed using Git. A GitHub repository was used for storing the application code online. The development server can run using `ng serve` and navigating to `http://localhost:4040/`. The app will automatically reload if you change any of the source files. 
+The code for this web application was developed, versioned, and managed using Git. A GitHub repository was used for storing the application code online. The development server can run using `ng serve` and navigating to `http://localhost:4040/`. The app will automatically reload if you change any of the source files. The project can be build using `ng build`. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build. After a successful build, the Express application can be started via `node server.js`.
 
 **This is a quick overview of the files:**
 
@@ -93,10 +93,6 @@ The “app.use” tells the app to use the provided parameters. These can be a f
 The port was set via "app.listen". "process.env.PORT || 8080" was used so either Heroku can set the port or the port 8080 is used if the backend is started via "node server.js". The Angular application can be serverd without the backend using the standard command "ng serve". 
 
 # 4. Deployment
-The Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
-* Production: after building the project, the Express application can be started via `node server.js`
-* Deployment: automatically via the Heroku continuous integration
-
 Heroku is used for the deployment of the Node.js application, as stated in the wiki before. First, the Heroku app needed to be connected with GitHub repository. This enables Heroku to automatically build and release if new changes are pushed to the GitHub master branch. Second, the application was deployed on the Linux containers of Heroku. Lastly, the web application will be accessible via the Internet, if the build was successful.
 
 Apart from that, the environment-specific configuration variables were set directly in Heroku for hiding the client id and client secret. The GitHub requests function also without the client id and client secret. However, people who clone the repository are strongly adviced to apply for their own authentication keys and insert them into the "users.service.ts" (comments were inserted for easier adjustments).
