@@ -1,5 +1,5 @@
 1. [Home](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki)
-2. [Online Reseach](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research)
+2. [Online Research](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Online-Research)
 3. [Interviews](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Interviews)
 4. [Project Goals](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/Project-Goal)
 5. [User Needs](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/User-Needs)
@@ -8,4 +8,4 @@
 8. [Technology Stack](https://github.com/johannesstroebele91/GitHub_User_Dashboard/wiki/Technology-Stack)
 9. [Application Explanation](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/Application-Explanation)
 10. [Lessons Learned](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/Lessons-Learned)
-11. [Potential Enhanvements](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/Potential-enhancement)
+11. [Potential Enhancements](https://github.com/johannesstroebele91/GitHubUserDashboard/wiki/Potential-enhancement)
