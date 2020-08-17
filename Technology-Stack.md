@@ -47,7 +47,7 @@ The explanation for the deciding on the technology stack above, can be seen belo
 
 * Performance & out of the box dependencies & flexibility: Angular comes with many dependencies out of the box, which makes it less flexible than React and Vue.js. This lowers its performance, especially for smaller projects. However, if these mostly very useful dependencies are excluded or used, the performance difference is rather negligible.
 * Debugging: Angular uses TypeScript, which reduces the risk of errors significantly, especially in large projects. For smaller ones, the effort of writing type secure mostly outbalances this advantage.
-* Fun/Learnability: Angular comes with many dependencies and like React with an older approach. Therefore, Vue.js is more easy and fun to learn.
+* Fun/Learnability: Angular comes with many dependencies and like React with an older approach. Therefore, Vue.js is easier and fun to learn.
 
 **References**
 
@@ -141,8 +141,8 @@ functionalities
 
 # 6. Data Foundations
 * In order to create a GitHub user dashboard, data from the GitHub user profile is necessary
-* GitHub provides [https://docs.github.com/en](several solution) to get this data
-* the GitHub REST API was choosen as explained below
+* GitHub provides [https://docs.github.com/en](several solutions) to get this data
+* the GitHub REST API was chosen as explained below
 
 ## 6.1. Communication protocols
 * Before deciding on the API, basic understanding of the communication protocols such as HTTP is needed 
@@ -166,7 +166,7 @@ functionalities
 * [HTTP and Websockets](https://medium.com/platform-engineer/web-api-design-35df8167460)
 
 ## 6.2. Data communication technologies
-* are mostly stateless (have not the ability to maintain their state on their own (so if you reload the page, everything is reseted)
+* are mostly stateless (have not the ability to maintain their state on their own (so if you reload the page, everything is reset)
 * most popular nowadays are APIs and Webhooks
 
 ## 6.2.1. API
@@ -193,10 +193,10 @@ functionalities
       * [GitHub GraphQL API v4](https://developer.github.com/v4/)
 
 ## 6.3.2. Webhook
-   * does stuff on it’s own when certain criteria is met or scenarios takes place
-   * General example; you tell you friend that he should notify you, if he organizes the next party
+   * does stuff on its own when certain criteria is met or scenarios takes place
+   * General example; you tell your friend that he should notify you, if he organizes the next party
    * Concrete example: only if a payment fails, a company gets a automated email via Stripe
-   * simply put, it’s an HTTP POST that is only triggered automatically when an event occurs (the external system you’re hooked to has a data update)
+   * simply put, it’s an HTTP POST that is only triggered automatically when an event occurs (the external system you’re hooked to have a data update)
    * reversal of the classic client-server relationship
    * should be used if data doesn't change constantly and to perform smaller requests and tasks
    * be aware, they aren’t used to regularly request data (never learn if something is borken)
@@ -204,7 +204,7 @@ functionalities
    * [GitHub Webhooks](https://developer.github.com/webhooks/)
 
 ## 6.4. Choosing an API
-* Objectively, GraphQL would be the best fit for this project due to due GitHub having strict call and resource limits for get requests via their APIs. However, it is questionable if the effort for setting up the schemas takes too long for this small university project.  
+* Objectively, GraphQL would be the best fit for this project due to GitHub having strict call and resource limits for get requests via their APIs. However, it is questionable if the effort for setting up the schemas takes too long for this small university project.  
 * A Webhook is not really needed, because the data of GitHub users does not change frequently, so a ordinary GET request via an API when pressing on the search user button, is sufficient  
 ***
 **Resources**
